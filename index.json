@@ -1,7 +1,7 @@
 {
  "v": 1,
- "built": "20261109",
- "release": "maps-20261109",
+ "built": "20261201",
+ "release": "maps-20261201",
  "source": "Protomaps basemap (OpenStreetMap)",
  "attribution": "© OpenStreetMap contributors",
  "regions": [
@@ -14,8 +14,8 @@
     1.7651,
     42.6494
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AD.pmtiles",
-   "bytes": 4133827,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AD.pmtiles",
+   "bytes": 4135316,
    "maxzoom": 14
   },
   {
@@ -27,8 +27,8 @@
     56.3836,
     26.0748
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AE.pmtiles",
-   "bytes": 39188484,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AE.pmtiles",
+   "bytes": 39211430,
    "maxzoom": 14
   },
   {
@@ -40,8 +40,8 @@
     74.8923,
     38.4737
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AF.pmtiles",
-   "bytes": 122186280,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AF.pmtiles",
+   "bytes": 122214479,
    "maxzoom": 14
   },
   {
@@ -53,8 +53,8 @@
     -61.6676,
     17.7277
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AG.pmtiles",
-   "bytes": 1570378,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AG.pmtiles",
+   "bytes": 1597638,
    "maxzoom": 14
   },
   {
@@ -66,8 +66,8 @@
     -62.9257,
     18.6013
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AI.pmtiles",
-   "bytes": 826340,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AI.pmtiles",
+   "bytes": 826741,
    "maxzoom": 14
   },
   {
@@ -79,8 +79,8 @@
     21.0367,
     42.6548
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AL.pmtiles",
-   "bytes": 50505315,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AL.pmtiles",
+   "bytes": 50872251,
    "maxzoom": 14
   },
   {
@@ -92,8 +92,8 @@
     46.6026,
     41.2905
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AM.pmtiles",
-   "bytes": 47638618,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AM.pmtiles",
+   "bytes": 47724524,
    "maxzoom": 14
   },
   {
@@ -105,8 +105,8 @@
     24.0617,
     -4.3912
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AO.pmtiles",
-   "bytes": 119756945,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AO.pmtiles",
+   "bytes": 119878437,
    "maxzoom": 14
   },
   {
@@ -118,8 +118,8 @@
     180,
     -60.5162
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AQ.pmtiles",
-   "bytes": 184137362,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AQ.pmtiles",
+   "bytes": 184139210,
    "maxzoom": 14
   },
   {
@@ -131,8 +131,8 @@
     -53.6616,
     -21.7869
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AR.pmtiles",
-   "bytes": 609811512,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AR.pmtiles",
+   "bytes": 611153631,
    "maxzoom": 14
   },
   {
@@ -144,21 +144,8 @@
     -168.1605,
     -11.0514
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AS.pmtiles",
-   "bytes": 808960,
-   "maxzoom": 14
-  },
-  {
-   "code": "AT",
-   "name": "Austria",
-   "bbox": [
-    9.5212,
-    46.3786,
-    17.1483,
-    49.0098
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AT.pmtiles",
-   "bytes": 554668303,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AS.pmtiles",
+   "bytes": 809012,
    "maxzoom": 14
   },
   {
@@ -170,8 +157,8 @@
     159.1065,
     -9.2402
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AU.pmtiles",
-   "bytes": 1011071631,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AU.pmtiles",
+   "bytes": 1013445419,
    "maxzoom": 14
   },
   {
@@ -183,8 +170,8 @@
     -69.8768,
     12.6321
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AW.pmtiles",
-   "bytes": 1721034,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AW.pmtiles",
+   "bytes": 1720940,
    "maxzoom": 14
   },
   {
@@ -196,8 +183,8 @@
     21.0967,
     60.4808
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AX.pmtiles",
-   "bytes": 9473424,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AX.pmtiles",
+   "bytes": 9754670,
    "maxzoom": 14
   },
   {
@@ -209,8 +196,8 @@
     50.6257,
     41.8904
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/AZ.pmtiles",
-   "bytes": 63572624,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/AZ.pmtiles",
+   "bytes": 63692738,
    "maxzoom": 14
   },
   {
@@ -222,8 +209,8 @@
     19.6189,
     45.2845
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BA.pmtiles",
-   "bytes": 190399714,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BA.pmtiles",
+   "bytes": 190929273,
    "maxzoom": 14
   },
   {
@@ -235,8 +222,8 @@
     -59.4269,
     13.3445
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BB.pmtiles",
-   "bytes": 2742872,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BB.pmtiles",
+   "bytes": 2744256,
    "maxzoom": 14
   },
   {
@@ -248,8 +235,8 @@
     92.6429,
     26.6235
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BD.pmtiles",
-   "bytes": 124014880,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BD.pmtiles",
+   "bytes": 124233599,
    "maxzoom": 14
   },
   {
@@ -261,8 +248,8 @@
     6.3745,
     51.4962
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BE.pmtiles",
-   "bytes": 340247039,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BE.pmtiles",
+   "bytes": 340622123,
    "maxzoom": 14
   },
   {
@@ -274,8 +261,8 @@
     2.3902,
     15.0799
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BF.pmtiles",
-   "bytes": 79496329,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BF.pmtiles",
+   "bytes": 79753100,
    "maxzoom": 14
   },
   {
@@ -287,8 +274,8 @@
     28.6035,
     44.2284
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BG.pmtiles",
-   "bytes": 203890331,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BG.pmtiles",
+   "bytes": 205537943,
    "maxzoom": 14
   },
   {
@@ -300,21 +287,8 @@
     50.8199,
     26.2874
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BH.pmtiles",
-   "bytes": 3917861,
-   "maxzoom": 14
-  },
-  {
-   "code": "BI",
-   "name": "Burundi",
-   "bbox": [
-    28.9869,
-    -4.4633,
-    30.834,
-    -2.3031
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BI.pmtiles",
-   "bytes": 28475168,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BH.pmtiles",
+   "bytes": 3947718,
    "maxzoom": 14
   },
   {
@@ -326,8 +300,8 @@
     3.8374,
     12.3992
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BJ.pmtiles",
-   "bytes": 30024621,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BJ.pmtiles",
+   "bytes": 30040796,
    "maxzoom": 14
   },
   {
@@ -339,8 +313,8 @@
     -62.7917,
     17.9291
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BL.pmtiles",
-   "bytes": 748777,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BL.pmtiles",
+   "bytes": 749156,
    "maxzoom": 14
   },
   {
@@ -352,8 +326,8 @@
     -64.6476,
     32.3887
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BM.pmtiles",
-   "bytes": 1304153,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BM.pmtiles",
+   "bytes": 1304226,
    "maxzoom": 14
   },
   {
@@ -365,8 +339,8 @@
     115.3607,
     5.0572
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BN.pmtiles",
-   "bytes": 4644650,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BN.pmtiles",
+   "bytes": 4648216,
    "maxzoom": 14
   },
   {
@@ -378,8 +352,8 @@
     -57.4657,
     -9.6798
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BO.pmtiles",
-   "bytes": 216019715,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BO.pmtiles",
+   "bytes": 216435599,
    "maxzoom": 14
   },
   {
@@ -401,8 +375,8 @@
       -66.6489,
       -7.1179
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-AC.pmtiles",
-     "bytes": 31375245,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-AC.pmtiles",
+     "bytes": 31394419,
      "maxzoom": 14
     },
     {
@@ -414,8 +388,8 @@
       -35.1483,
       -8.8326
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-AL.pmtiles",
-     "bytes": 16947935,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-AL.pmtiles",
+     "bytes": 16990987,
      "maxzoom": 14
     },
     {
@@ -427,8 +401,8 @@
       -56.3119,
       2.2359
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-AM.pmtiles",
-     "bytes": 113282793,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-AM.pmtiles",
+     "bytes": 113535954,
      "maxzoom": 14
     },
     {
@@ -440,8 +414,8 @@
       -49.873,
       4.4411
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-AP.pmtiles",
-     "bytes": 12038196,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-AP.pmtiles",
+     "bytes": 12041557,
      "maxzoom": 14
     },
     {
@@ -453,8 +427,8 @@
       -37.3608,
       -8.5286
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-BA.pmtiles",
-     "bytes": 144194263,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-BA.pmtiles",
+     "bytes": 144248967,
      "maxzoom": 14
     },
     {
@@ -466,8 +440,8 @@
       -37.2364,
       -2.7863
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-CE.pmtiles",
-     "bytes": 65368621,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-CE.pmtiles",
+     "bytes": 65652016,
      "maxzoom": 14
     },
     {
@@ -479,8 +453,8 @@
       -47.3025,
       -15.4899
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-DF.pmtiles",
-     "bytes": 13802719,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-DF.pmtiles",
+     "bytes": 13873955,
      "maxzoom": 14
     },
     {
@@ -492,8 +466,8 @@
       -28.8771,
       -17.8743
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-ES.pmtiles",
-     "bytes": 214425461,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-ES.pmtiles",
+     "bytes": 214434364,
      "maxzoom": 14
     },
     {
@@ -505,8 +479,8 @@
       -45.9125,
       -12.3999
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-GO.pmtiles",
-     "bytes": 89733802,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-GO.pmtiles",
+     "bytes": 90032799,
      "maxzoom": 14
     },
     {
@@ -518,8 +492,8 @@
       -41.8125,
       -1.0551
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-MA.pmtiles",
-     "bytes": 52423649,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-MA.pmtiles",
+     "bytes": 52524335,
      "maxzoom": 14
     },
     {
@@ -531,8 +505,8 @@
       -39.8607,
       -14.2389
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-MG.pmtiles",
-     "bytes": 306906819,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-MG.pmtiles",
+     "bytes": 307699843,
      "maxzoom": 14
     },
     {
@@ -544,8 +518,8 @@
       -50.9371,
       -17.1873
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-MS.pmtiles",
-     "bytes": 51255564,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-MS.pmtiles",
+     "bytes": 51308231,
      "maxzoom": 14
     },
     {
@@ -557,8 +531,8 @@
       -50.2357,
       -7.3391
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-MT.pmtiles",
-     "bytes": 112758349,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-MT.pmtiles",
+     "bytes": 113295755,
      "maxzoom": 14
     },
     {
@@ -570,8 +544,8 @@
       -46.0647,
       2.609
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-PA.pmtiles",
-     "bytes": 101931490,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-PA.pmtiles",
+     "bytes": 102161130,
      "maxzoom": 14
     },
     {
@@ -583,8 +557,8 @@
       -34.7936,
       -6.0224
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-PB.pmtiles",
-     "bytes": 36480540,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-PB.pmtiles",
+     "bytes": 36509407,
      "maxzoom": 14
     },
     {
@@ -596,8 +570,8 @@
       -34.8053,
       -7.2698
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-PE.pmtiles",
-     "bytes": 46601651,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-PE.pmtiles",
+     "bytes": 46671851,
      "maxzoom": 14
     },
     {
@@ -609,8 +583,8 @@
       -40.4133,
       -2.7448
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-PI.pmtiles",
-     "bytes": 50515101,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-PI.pmtiles",
+     "bytes": 50631680,
      "maxzoom": 14
     },
     {
@@ -622,8 +596,8 @@
       -48.0325,
       -22.5217
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-PR.pmtiles",
-     "bytes": 170287099,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-PR.pmtiles",
+     "bytes": 171016739,
      "maxzoom": 14
     },
     {
@@ -635,8 +609,8 @@
       -40.9592,
       -20.7769
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-RJ.pmtiles",
-     "bytes": 54861672,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-RJ.pmtiles",
+     "bytes": 54950865,
      "maxzoom": 14
     },
     {
@@ -648,8 +622,8 @@
       -29.3453,
       0.8913
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-RN.pmtiles",
-     "bytes": 20409324,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-RN.pmtiles",
+     "bytes": 20412494,
      "maxzoom": 14
     },
     {
@@ -661,8 +635,8 @@
       -59.8223,
       -8.0005
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-RO.pmtiles",
-     "bytes": 26715232,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-RO.pmtiles",
+     "bytes": 26741906,
      "maxzoom": 14
     },
     {
@@ -674,8 +648,8 @@
       -58.8705,
       5.2672
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-RR.pmtiles",
-     "bytes": 19220648,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-RR.pmtiles",
+     "bytes": 19225842,
      "maxzoom": 14
     },
     {
@@ -687,8 +661,8 @@
       -49.6997,
       -27.072
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-RS.pmtiles",
-     "bytes": 130306217,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-RS.pmtiles",
+     "bytes": 130610996,
      "maxzoom": 14
     },
     {
@@ -700,8 +674,8 @@
       -48.3773,
       -25.9715
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-SC.pmtiles",
-     "bytes": 110940923,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-SC.pmtiles",
+     "bytes": 111047822,
      "maxzoom": 14
     },
     {
@@ -713,8 +687,8 @@
       -36.4081,
       -9.5268
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-SE.pmtiles",
-     "bytes": 13803575,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-SE.pmtiles",
+     "bytes": 13790072,
      "maxzoom": 14
     },
     {
@@ -726,8 +700,8 @@
       -44.162,
       -19.7808
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-SP.pmtiles",
-     "bytes": 233543106,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-SP.pmtiles",
+     "bytes": 233830335,
      "maxzoom": 14
     },
     {
@@ -739,8 +713,8 @@
       -45.7577,
       -5.1638
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BR-TO.pmtiles",
-     "bytes": 32340217,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BR-TO.pmtiles",
+     "bytes": 32378138,
      "maxzoom": 14
     }
    ]
@@ -754,8 +728,8 @@
     -72.7462,
     26.9284
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BS.pmtiles",
-   "bytes": 11525221,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BS.pmtiles",
+   "bytes": 11643168,
    "maxzoom": 14
   },
   {
@@ -767,8 +741,8 @@
     92.0888,
     28.3584
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BT.pmtiles",
-   "bytes": 32201778,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BT.pmtiles",
+   "bytes": 32224865,
    "maxzoom": 14
   },
   {
@@ -780,8 +754,8 @@
     29.3501,
     -17.7818
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BW.pmtiles",
-   "bytes": 57335744,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BW.pmtiles",
+   "bytes": 57349494,
    "maxzoom": 14
   },
   {
@@ -793,8 +767,8 @@
     32.7195,
     56.1568
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BY.pmtiles",
-   "bytes": 426619517,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BY.pmtiles",
+   "bytes": 428215400,
    "maxzoom": 14
   },
   {
@@ -806,190 +780,9 @@
     -87.7831,
     18.4908
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/BZ.pmtiles",
-   "bytes": 29095499,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/BZ.pmtiles",
+   "bytes": 29097968,
    "maxzoom": 14
-  },
-  {
-   "code": "CA",
-   "name": "Canada",
-   "bbox": [
-    -141.0056,
-    41.6691,
-    -52.6166,
-    83.1165
-   ],
-   "parts": [
-    {
-     "code": "CA-AB",
-     "name": "Alberta",
-     "bbox": [
-      -120.001,
-      48.9925,
-      -109.9993,
-      60.0001
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-AB.pmtiles",
-     "bytes": 465265963,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-BC",
-     "name": "British Columbia",
-     "bbox": [
-      -139.0602,
-      48.3061,
-      -114.0375,
-      60.0001
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-BC.pmtiles",
-     "bytes": 921393226,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-MB",
-     "name": "Manitoba",
-     "bbox": [
-      -102.0016,
-      48.9927,
-      -88.947,
-      60.0001
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-MB.pmtiles",
-     "bytes": 338161244,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-NB",
-     "name": "New Brunswick",
-     "bbox": [
-      -69.0636,
-      44.6028,
-      -63.7711,
-      48.0751
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-NB.pmtiles",
-     "bytes": 81359424,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-NL",
-     "name": "Newfoundland and Labrador",
-     "bbox": [
-      -67.8081,
-      46.6184,
-      -52.6166,
-      60.3727
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-NL.pmtiles",
-     "bytes": 355905303,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-NS",
-     "name": "Nova Scotia",
-     "bbox": [
-      -66.3277,
-      43.4221,
-      -59.6886,
-      47.0348
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-NS.pmtiles",
-     "bytes": 93109099,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-NT",
-     "name": "Northwest Territories",
-     "bbox": [
-      -136.4454,
-      60.0001,
-      -101.9866,
-      78.7663
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-NT.pmtiles",
-     "bytes": 832416941,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-NU",
-     "name": "Nunavut",
-     "bbox": [
-      -120.6808,
-      51.9186,
-      -61.0855,
-      83.1165
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-NU.pmtiles",
-     "bytes": 1357065563,
-     "maxzoom": 13
-    },
-    {
-     "code": "CA-ON",
-     "name": "Ontario",
-     "bbox": [
-      -95.1612,
-      41.6691,
-      -74.3462,
-      56.8613
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-ON.pmtiles",
-     "bytes": 1071403500,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-PE",
-     "name": "Prince Edward Island",
-     "bbox": [
-      -64.4168,
-      45.9508,
-      -61.977,
-      47.0673
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-PE.pmtiles",
-     "bytes": 12459860,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-QC",
-     "name": "Quebec",
-     "bbox": [
-      -79.7656,
-      44.998,
-      -57.1003,
-      62.5938
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-QC.pmtiles",
-     "bytes": 1389541549,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-SK",
-     "name": "Saskatchewan",
-     "bbox": [
-      -110.0,
-      48.9926,
-      -101.3643,
-      60.0001
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-SK.pmtiles",
-     "bytes": 222202132,
-     "maxzoom": 14
-    },
-    {
-     "code": "CA-YT",
-     "name": "Yukon",
-     "bbox": [
-      -141.0056,
-      60.0001,
-      -123.8191,
-      69.6542
-     ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CA-YT.pmtiles",
-     "bytes": 146788605,
-     "maxzoom": 14
-    }
-   ]
   },
   {
    "code": "CD",
@@ -1000,8 +793,8 @@
     31.2804,
     5.3753
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CD.pmtiles",
-   "bytes": 406370199,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CD.pmtiles",
+   "bytes": 406437453,
    "maxzoom": 14
   },
   {
@@ -1013,8 +806,8 @@
     27.4413,
     11.0008
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CF.pmtiles",
-   "bytes": 208674791,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CF.pmtiles",
+   "bytes": 208679678,
    "maxzoom": 14
   },
   {
@@ -1026,8 +819,8 @@
     18.6424,
     3.7083
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CG.pmtiles",
-   "bytes": 47328042,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CG.pmtiles",
+   "bytes": 47365954,
    "maxzoom": 14
   },
   {
@@ -1039,8 +832,8 @@
     10.4666,
     47.8012
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CH.pmtiles",
-   "bytes": 294648133,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CH.pmtiles",
+   "bytes": 295429597,
    "maxzoom": 14
   },
   {
@@ -1052,8 +845,8 @@
     -2.5063,
     10.7265
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CI.pmtiles",
-   "bytes": 76285071,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CI.pmtiles",
+   "bytes": 76319573,
    "maxzoom": 14
   },
   {
@@ -1065,8 +858,8 @@
     -157.3128,
     -8.9467
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CK.pmtiles",
-   "bytes": 742046,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CK.pmtiles",
+   "bytes": 742126,
    "maxzoom": 14
   },
   {
@@ -1078,8 +871,8 @@
     -66.4208,
     -17.5066
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CL.pmtiles",
-   "bytes": 328184384,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CL.pmtiles",
+   "bytes": 329205596,
    "maxzoom": 14
   },
   {
@@ -1091,8 +884,8 @@
     16.2077,
     13.0811
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CM.pmtiles",
-   "bytes": 277008899,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CM.pmtiles",
+   "bytes": 277140412,
    "maxzoom": 14
   },
   {
@@ -1114,8 +907,8 @@
       119.6298,
       34.6428
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-AH.pmtiles",
-     "bytes": 89372592,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-AH.pmtiles",
+     "bytes": 89580387,
      "maxzoom": 14
     },
     {
@@ -1127,8 +920,8 @@
       117.4886,
       41.0477
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-BJ.pmtiles",
-     "bytes": 42680738,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-BJ.pmtiles",
+     "bytes": 42799225,
      "maxzoom": 14
     },
     {
@@ -1140,8 +933,8 @@
       110.1755,
       32.1976
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-CQ.pmtiles",
-     "bytes": 55826355,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-CQ.pmtiles",
+     "bytes": 56219306,
      "maxzoom": 14
     },
     {
@@ -1153,8 +946,8 @@
       120.4292,
       28.326
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-FJ.pmtiles",
-     "bytes": 72958808,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-FJ.pmtiles",
+     "bytes": 73464311,
      "maxzoom": 14
     },
     {
@@ -1166,8 +959,8 @@
       117.1746,
       25.5176
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-GD.pmtiles",
-     "bytes": 168896358,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-GD.pmtiles",
+     "bytes": 171627935,
      "maxzoom": 14
     },
     {
@@ -1179,8 +972,8 @@
       108.7053,
       42.7871
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-GS.pmtiles",
-     "bytes": 125209554,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-GS.pmtiles",
+     "bytes": 126271135,
      "maxzoom": 14
     },
     {
@@ -1192,8 +985,8 @@
       112.0526,
       26.3899
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-GX.pmtiles",
-     "bytes": 99769075,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-GX.pmtiles",
+     "bytes": 101463164,
      "maxzoom": 14
     },
     {
@@ -1205,8 +998,8 @@
       109.5214,
       29.2461
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-GZ.pmtiles",
-     "bytes": 64760335,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-GZ.pmtiles",
+     "bytes": 64921226,
      "maxzoom": 14
     },
     {
@@ -1218,8 +1011,8 @@
       116.6412,
       36.3653
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-HA.pmtiles",
-     "bytes": 102189245,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-HA.pmtiles",
+     "bytes": 102492413,
      "maxzoom": 14
     },
     {
@@ -1231,8 +1024,8 @@
       116.1473,
       33.2665
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-HB.pmtiles",
-     "bytes": 96379332,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-HB.pmtiles",
+     "bytes": 96803860,
      "maxzoom": 14
     },
     {
@@ -1244,8 +1037,8 @@
       119.8502,
       42.6215
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-HE.pmtiles",
-     "bytes": 135023918,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-HE.pmtiles",
+     "bytes": 135626983,
      "maxzoom": 14
     },
     {
@@ -1257,8 +1050,8 @@
       111.0347,
       20.1636
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-HI.pmtiles",
-     "bytes": 16857543,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-HI.pmtiles",
+     "bytes": 16967770,
      "maxzoom": 14
     },
     {
@@ -1270,8 +1063,8 @@
       134.7726,
       53.5694
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-HL.pmtiles",
-     "bytes": 117268108,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-HL.pmtiles",
+     "bytes": 117571641,
      "maxzoom": 14
     },
     {
@@ -1283,8 +1076,8 @@
       114.2343,
       30.0984
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-HN.pmtiles",
-     "bytes": 93737288,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-HN.pmtiles",
+     "bytes": 94252835,
      "maxzoom": 14
     },
     {
@@ -1296,8 +1089,8 @@
       131.2818,
       46.2935
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-JL.pmtiles",
-     "bytes": 74416259,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-JL.pmtiles",
+     "bytes": 74888846,
      "maxzoom": 14
     },
     {
@@ -1309,8 +1102,8 @@
       121.9304,
       35.1126
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-JS.pmtiles",
-     "bytes": 106021811,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-JS.pmtiles",
+     "bytes": 106378063,
      "maxzoom": 14
     },
     {
@@ -1322,8 +1115,8 @@
       118.4763,
       30.0565
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-JX.pmtiles",
-     "bytes": 98396640,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-JX.pmtiles",
+     "bytes": 99473353,
      "maxzoom": 14
     },
     {
@@ -1335,8 +1128,8 @@
       125.7689,
       43.4723
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-LN.pmtiles",
-     "bytes": 66121776,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-LN.pmtiles",
+     "bytes": 66756787,
      "maxzoom": 14
     },
     {
@@ -1348,8 +1141,8 @@
       126.0563,
       53.3241
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-NM.pmtiles",
-     "bytes": 153039387,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-NM.pmtiles",
+     "bytes": 153374385,
      "maxzoom": 14
     },
     {
@@ -1361,8 +1154,8 @@
       107.6617,
       39.373
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-NX.pmtiles",
-     "bytes": 19411746,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-NX.pmtiles",
+     "bytes": 19455070,
      "maxzoom": 14
     },
     {
@@ -1374,8 +1167,8 @@
       103.0404,
       39.3243
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-QH.pmtiles",
-     "bytes": 67359717,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-QH.pmtiles",
+     "bytes": 67518669,
      "maxzoom": 14
     },
     {
@@ -1387,8 +1180,8 @@
       108.5235,
       34.2997
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-SC.pmtiles",
-     "bytes": 196729191,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-SC.pmtiles",
+     "bytes": 199336083,
      "maxzoom": 14
     },
     {
@@ -1400,8 +1193,8 @@
       122.6887,
       38.3955
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-SD.pmtiles",
-     "bytes": 123172762,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-SD.pmtiles",
+     "bytes": 123623567,
      "maxzoom": 14
     },
     {
@@ -1413,8 +1206,8 @@
       121.9866,
       31.8411
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-SH.pmtiles",
-     "bytes": 24023877,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-SH.pmtiles",
+     "bytes": 24121762,
      "maxzoom": 14
     },
     {
@@ -1426,8 +1219,8 @@
       111.2267,
       39.5808
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-SN.pmtiles",
-     "bytes": 180165206,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-SN.pmtiles",
+     "bytes": 204142378,
      "maxzoom": 14
     },
     {
@@ -1439,8 +1232,8 @@
       114.5409,
       40.7426
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-SX.pmtiles",
-     "bytes": 72602156,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-SX.pmtiles",
+     "bytes": 73205577,
      "maxzoom": 14
     },
     {
@@ -1452,8 +1245,8 @@
       118.0131,
       40.257
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-TJ.pmtiles",
-     "bytes": 20522137,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-TJ.pmtiles",
+     "bytes": 20846293,
      "maxzoom": 14
     },
     {
@@ -1465,8 +1258,8 @@
       96.3663,
       49.1658
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-XJ.pmtiles",
-     "bytes": 143099314,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-XJ.pmtiles",
+     "bytes": 143456942,
      "maxzoom": 14
     },
     {
@@ -1478,8 +1271,8 @@
       99.1088,
       36.4548
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-XZ.pmtiles",
-     "bytes": 132699049,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-XZ.pmtiles",
+     "bytes": 133441619,
      "maxzoom": 14
     },
     {
@@ -1491,8 +1284,8 @@
       106.2,
       29.2238
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-YN.pmtiles",
-     "bytes": 146843725,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-YN.pmtiles",
+     "bytes": 147872022,
      "maxzoom": 14
     },
     {
@@ -1504,8 +1297,8 @@
       122.5311,
       31.1778
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CN-ZJ.pmtiles",
-     "bytes": 131596687,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CN-ZJ.pmtiles",
+     "bytes": 132195332,
      "maxzoom": 14
     }
    ]
@@ -1519,8 +1312,8 @@
     -66.8751,
     13.5784
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CO.pmtiles",
-   "bytes": 286776477,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CO.pmtiles",
+   "bytes": 287326553,
    "maxzoom": 14
   },
   {
@@ -1532,21 +1325,8 @@
     -82.5628,
     11.2099
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CR.pmtiles",
-   "bytes": 42634895,
-   "maxzoom": 14
-  },
-  {
-   "code": "CU",
-   "name": "Cuba",
-   "bbox": [
-    -84.9496,
-    19.8278,
-    -74.1329,
-    23.2656
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CU.pmtiles",
-   "bytes": 66551270,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CR.pmtiles",
+   "bytes": 42652774,
    "maxzoom": 14
   },
   {
@@ -1558,8 +1338,8 @@
     -22.6666,
     17.1966
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CV.pmtiles",
-   "bytes": 8319792,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CV.pmtiles",
+   "bytes": 8319795,
    "maxzoom": 14
   },
   {
@@ -1571,8 +1351,8 @@
     -68.7397,
     12.3915
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CW.pmtiles",
-   "bytes": 2645025,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CW.pmtiles",
+   "bytes": 2651199,
    "maxzoom": 14
   },
   {
@@ -1584,8 +1364,8 @@
     34.0991,
     35.1871
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CY.pmtiles",
-   "bytes": 20936911,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CY.pmtiles",
+   "bytes": 20971449,
    "maxzoom": 14
   },
   {
@@ -1597,8 +1377,8 @@
     18.8374,
     51.04
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/CZ.pmtiles",
-   "bytes": 553714023,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/CZ.pmtiles",
+   "bytes": 554439495,
    "maxzoom": 14
   },
   {
@@ -1620,8 +1400,8 @@
       14.7614,
       53.5438
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-BB.pmtiles",
-     "bytes": 140113059,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-BB.pmtiles",
+     "bytes": 140477412,
      "maxzoom": 14
     },
     {
@@ -1633,8 +1413,8 @@
       13.7509,
       52.6636
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-BE.pmtiles",
-     "bytes": 24905917,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-BE.pmtiles",
+     "bytes": 24939035,
      "maxzoom": 14
     },
     {
@@ -1646,8 +1426,8 @@
       10.4951,
       49.7956
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-BW.pmtiles",
-     "bytes": 333700541,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-BW.pmtiles",
+     "bytes": 334658183,
      "maxzoom": 14
     },
     {
@@ -1659,8 +1439,8 @@
       13.8169,
       50.5629
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-BY.pmtiles",
-     "bytes": 503264225,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-BY.pmtiles",
+     "bytes": 504073942,
      "maxzoom": 14
     },
     {
@@ -1672,8 +1452,8 @@
       8.9899,
       53.6171
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-HB.pmtiles",
-     "bytes": 10642443,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-HB.pmtiles",
+     "bytes": 10656303,
      "maxzoom": 14
     },
     {
@@ -1685,8 +1465,8 @@
       10.2329,
       51.655
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-HE.pmtiles",
-     "bytes": 189665177,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-HE.pmtiles",
+     "bytes": 190161052,
      "maxzoom": 14
     },
     {
@@ -1698,8 +1478,8 @@
       10.328,
       53.7278
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-HH.pmtiles",
-     "bytes": 18448562,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-HH.pmtiles",
+     "bytes": 18463008,
      "maxzoom": 14
     },
     {
@@ -1711,8 +1491,8 @@
       14.3913,
       54.6884
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-MV.pmtiles",
-     "bytes": 108672291,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-MV.pmtiles",
+     "bytes": 108757636,
      "maxzoom": 14
     },
     {
@@ -1724,8 +1504,8 @@
       11.5813,
       53.8925
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-NI.pmtiles",
-     "bytes": 323752109,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-NI.pmtiles",
+     "bytes": 324002221,
      "maxzoom": 14
     },
     {
@@ -1737,8 +1517,8 @@
       9.4621,
       52.5242
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-NW.pmtiles",
-     "bytes": 393033995,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-NW.pmtiles",
+     "bytes": 393300222,
      "maxzoom": 14
     },
     {
@@ -1750,8 +1530,8 @@
       8.5046,
       50.9327
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-RP.pmtiles",
-     "bytes": 173631130,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-RP.pmtiles",
+     "bytes": 174122975,
      "maxzoom": 14
     },
     {
@@ -1763,8 +1543,8 @@
       11.3142,
       55.0653
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-SH.pmtiles",
-     "bytes": 105976304,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-SH.pmtiles",
+     "bytes": 106128165,
      "maxzoom": 14
     },
     {
@@ -1776,8 +1556,8 @@
       7.3906,
       49.6295
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-SL.pmtiles",
-     "bytes": 28887098,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-SL.pmtiles",
+     "bytes": 28963958,
      "maxzoom": 14
     },
     {
@@ -1789,8 +1569,8 @@
       15.0221,
       51.6701
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-SN.pmtiles",
-     "bytes": 148089142,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-SN.pmtiles",
+     "bytes": 148284450,
      "maxzoom": 14
     },
     {
@@ -1802,8 +1582,8 @@
       13.2368,
       53.0503
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-ST.pmtiles",
-     "bytes": 111861427,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-ST.pmtiles",
+     "bytes": 112338739,
      "maxzoom": 14
     },
     {
@@ -1815,8 +1595,8 @@
       12.6474,
       51.6374
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DE-TH.pmtiles",
-     "bytes": 110205906,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DE-TH.pmtiles",
+     "bytes": 110304358,
      "maxzoom": 14
     }
    ]
@@ -1830,8 +1610,8 @@
     43.4187,
     12.7079
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DJ.pmtiles",
-   "bytes": 5524045,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DJ.pmtiles",
+   "bytes": 5524295,
    "maxzoom": 14
   },
   {
@@ -1843,8 +1623,8 @@
     15.1514,
     57.7512
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DK.pmtiles",
-   "bytes": 285762954,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DK.pmtiles",
+   "bytes": 286232513,
    "maxzoom": 14
   },
   {
@@ -1856,8 +1636,8 @@
     -61.2493,
     15.6339
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DM.pmtiles",
-   "bytes": 1852284,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DM.pmtiles",
+   "bytes": 1852360,
    "maxzoom": 14
   },
   {
@@ -1869,8 +1649,8 @@
     -68.3286,
     19.9377
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DO.pmtiles",
-   "bytes": 26410438,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DO.pmtiles",
+   "bytes": 26434212,
    "maxzoom": 14
   },
   {
@@ -1882,8 +1662,8 @@
     11.9689,
     37.0939
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/DZ.pmtiles",
-   "bytes": 222327326,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/DZ.pmtiles",
+   "bytes": 222917726,
    "maxzoom": 14
   },
   {
@@ -1895,21 +1675,8 @@
     -75.2273,
     1.6644
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/EC.pmtiles",
-   "bytes": 102552993,
-   "maxzoom": 14
-  },
-  {
-   "code": "EE",
-   "name": "Estonia",
-   "bbox": [
-    21.8324,
-    57.5158,
-    28.1865,
-    59.6709
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/EE.pmtiles",
-   "bytes": 120816186,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/EC.pmtiles",
+   "bytes": 102711621,
    "maxzoom": 14
   },
   {
@@ -1921,8 +1688,8 @@
     36.8992,
     31.6565
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/EG.pmtiles",
-   "bytes": 126737440,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/EG.pmtiles",
+   "bytes": 126890852,
    "maxzoom": 14
   },
   {
@@ -1934,8 +1701,8 @@
     -8.6808,
     27.6615
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/EH.pmtiles",
-   "bytes": 4800831,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/EH.pmtiles",
+   "bytes": 4799980,
    "maxzoom": 14
   },
   {
@@ -1947,8 +1714,8 @@
     43.1239,
     18.0048
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ER.pmtiles",
-   "bytes": 21482217,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ER.pmtiles",
+   "bytes": 21500259,
    "maxzoom": 14
   },
   {
@@ -1960,8 +1727,8 @@
     4.3371,
     43.7934
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ES.pmtiles",
-   "bytes": 1156837101,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ES.pmtiles",
+   "bytes": 1160244118,
    "maxzoom": 14
   },
   {
@@ -1973,8 +1740,8 @@
     47.9792,
     14.8795
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ET.pmtiles",
-   "bytes": 145114714,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ET.pmtiles",
+   "bytes": 145248022,
    "maxzoom": 14
   },
   {
@@ -1986,8 +1753,8 @@
     31.5695,
     70.0753
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FI.pmtiles",
-   "bytes": 950877767,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FI.pmtiles",
+   "bytes": 956449775,
    "maxzoom": 14
   },
   {
@@ -1999,8 +1766,8 @@
     180,
     -12.4753
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FJ.pmtiles",
-   "bytes": 11088138,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FJ.pmtiles",
+   "bytes": 11090705,
    "maxzoom": 14
   },
   {
@@ -2012,8 +1779,8 @@
     -57.7343,
     -51.0278
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FK.pmtiles",
-   "bytes": 8513967,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FK.pmtiles",
+   "bytes": 8517565,
    "maxzoom": 14
   },
   {
@@ -2025,8 +1792,8 @@
     163.0466,
     9.7756
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FM.pmtiles",
-   "bytes": 1655311,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FM.pmtiles",
+   "bytes": 1655486,
    "maxzoom": 14
   },
   {
@@ -2038,8 +1805,8 @@
     -6.2758,
     62.3989
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FO.pmtiles",
-   "bytes": 6875348,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FO.pmtiles",
+   "bytes": 6883683,
    "maxzoom": 14
   },
   {
@@ -2061,8 +1828,8 @@
       6.1364,
       46.5112
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-01.pmtiles",
-     "bytes": 49279739,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-01.pmtiles",
+     "bytes": 49385031,
      "maxzoom": 14
     },
     {
@@ -2074,8 +1841,8 @@
       4.2502,
       50.0601
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-02.pmtiles",
-     "bytes": 33550151,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-02.pmtiles",
+     "bytes": 33610662,
      "maxzoom": 14
     },
     {
@@ -2087,8 +1854,8 @@
       4.0014,
       46.7932
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-03.pmtiles",
-     "bytes": 31240236,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-03.pmtiles",
+     "bytes": 31252979,
      "maxzoom": 14
     },
     {
@@ -2100,8 +1867,8 @@
       6.9456,
       44.6609
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-04.pmtiles",
-     "bytes": 29413454,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-04.pmtiles",
+     "bytes": 29465798,
      "maxzoom": 14
     },
     {
@@ -2113,8 +1880,8 @@
       7.0552,
       45.1248
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-05.pmtiles",
-     "bytes": 30520278,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-05.pmtiles",
+     "bytes": 30619768,
      "maxzoom": 14
     },
     {
@@ -2126,8 +1893,8 @@
       7.6919,
       44.3546
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-06.pmtiles",
-     "bytes": 23551982,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-06.pmtiles",
+     "bytes": 23572052,
      "maxzoom": 14
     },
     {
@@ -2139,8 +1906,8 @@
       4.8926,
       45.3657
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-07.pmtiles",
-     "bytes": 35091189,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-07.pmtiles",
+     "bytes": 35322319,
      "maxzoom": 14
     },
     {
@@ -2152,8 +1919,8 @@
       5.3912,
       50.1613
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-08.pmtiles",
-     "bytes": 22243271,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-08.pmtiles",
+     "bytes": 22331081,
      "maxzoom": 14
     },
     {
@@ -2165,8 +1932,8 @@
       2.1688,
       43.3084
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-09.pmtiles",
-     "bytes": 22749533,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-09.pmtiles",
+     "bytes": 22754709,
      "maxzoom": 14
     },
     {
@@ -2178,8 +1945,8 @@
       4.8624,
       48.7107
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-10.pmtiles",
-     "bytes": 21922546,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-10.pmtiles",
+     "bytes": 21955451,
      "maxzoom": 14
     },
     {
@@ -2191,8 +1958,8 @@
       3.2443,
       43.4423
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-11.pmtiles",
-     "bytes": 30415912,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-11.pmtiles",
+     "bytes": 30441203,
      "maxzoom": 14
     },
     {
@@ -2204,8 +1971,8 @@
       3.4475,
       44.9354
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-12.pmtiles",
-     "bytes": 41280002,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-12.pmtiles",
+     "bytes": 41326318,
      "maxzoom": 14
     },
     {
@@ -2217,8 +1984,8 @@
       5.8132,
       43.9328
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-13.pmtiles",
-     "bytes": 36629682,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-13.pmtiles",
+     "bytes": 36819148,
      "maxzoom": 14
     },
     {
@@ -2230,8 +1997,8 @@
       0.4314,
       49.4347
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-14.pmtiles",
-     "bytes": 38237358,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-14.pmtiles",
+     "bytes": 38267197,
      "maxzoom": 14
     },
     {
@@ -2243,8 +2010,8 @@
       3.3697,
       45.48
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-15.pmtiles",
-     "bytes": 25672842,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-15.pmtiles",
+     "bytes": 25699457,
      "maxzoom": 14
     },
     {
@@ -2256,8 +2023,8 @@
       0.9241,
       46.1385
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-16.pmtiles",
-     "bytes": 26228701,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-16.pmtiles",
+     "bytes": 26239672,
      "maxzoom": 14
     },
     {
@@ -2269,8 +2036,8 @@
       0.0003,
       46.3624
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-17.pmtiles",
-     "bytes": 39455582,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-17.pmtiles",
+     "bytes": 39473134,
      "maxzoom": 14
     },
     {
@@ -2282,8 +2049,8 @@
       3.0756,
       47.6244
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-18.pmtiles",
-     "bytes": 25652949,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-18.pmtiles",
+     "bytes": 25693903,
      "maxzoom": 14
     },
     {
@@ -2295,8 +2062,8 @@
       2.5255,
       45.7609
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-19.pmtiles",
-     "bytes": 30187773,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-19.pmtiles",
+     "bytes": 30202508,
      "maxzoom": 14
     },
     {
@@ -2308,8 +2075,8 @@
       5.5217,
       48.022
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-21.pmtiles",
-     "bytes": 38473347,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-21.pmtiles",
+     "bytes": 38527928,
      "maxzoom": 14
     },
     {
@@ -2321,8 +2088,8 @@
       -1.9089,
       48.8767
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-22.pmtiles",
-     "bytes": 43307956,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-22.pmtiles",
+     "bytes": 43336651,
      "maxzoom": 14
     },
     {
@@ -2334,8 +2101,8 @@
       2.5977,
       46.452
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-23.pmtiles",
-     "bytes": 36291983,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-23.pmtiles",
+     "bytes": 36524988,
      "maxzoom": 14
     },
     {
@@ -2347,8 +2114,8 @@
       1.4586,
       45.7103
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-24.pmtiles",
-     "bytes": 43726955,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-24.pmtiles",
+     "bytes": 43789696,
      "maxzoom": 14
     },
     {
@@ -2360,8 +2127,8 @@
       7.0443,
       47.5629
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-25.pmtiles",
-     "bytes": 34292813,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-25.pmtiles",
+     "bytes": 34325371,
      "maxzoom": 14
     },
     {
@@ -2373,8 +2140,8 @@
       5.8306,
       45.3439
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-26.pmtiles",
-     "bytes": 39998429,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-26.pmtiles",
+     "bytes": 40054710,
      "maxzoom": 14
     },
     {
@@ -2386,8 +2153,8 @@
       1.7834,
       49.4936
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-27.pmtiles",
-     "bytes": 27088039,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-27.pmtiles",
+     "bytes": 27092782,
      "maxzoom": 14
     },
     {
@@ -2399,8 +2166,8 @@
       1.9997,
       48.9395
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-28.pmtiles",
-     "bytes": 22470172,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-28.pmtiles",
+     "bytes": 22490726,
      "maxzoom": 14
     },
     {
@@ -2412,8 +2179,8 @@
       -3.3858,
       48.7332
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-29.pmtiles",
-     "bytes": 46670027,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-29.pmtiles",
+     "bytes": 46898489,
      "maxzoom": 14
     },
     {
@@ -2425,8 +2192,8 @@
       9.403,
       42.3867
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-2A.pmtiles",
-     "bytes": 12522429,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-2A.pmtiles",
+     "bytes": 12523690,
      "maxzoom": 14
     },
     {
@@ -2438,8 +2205,8 @@
       9.5596,
       43.0174
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-2B.pmtiles",
-     "bytes": 13061464,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-2B.pmtiles",
+     "bytes": 13062014,
      "maxzoom": 14
     },
     {
@@ -2451,8 +2218,8 @@
       4.8498,
       44.4579
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-30.pmtiles",
-     "bytes": 33172843,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-30.pmtiles",
+     "bytes": 33223614,
      "maxzoom": 14
     },
     {
@@ -2464,8 +2231,8 @@
       2.0531,
       43.9183
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-31.pmtiles",
-     "bytes": 48660004,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-31.pmtiles",
+     "bytes": 48689977,
      "maxzoom": 14
     },
     {
@@ -2477,8 +2244,8 @@
       1.1923,
       44.0728
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-32.pmtiles",
-     "bytes": 41185474,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-32.pmtiles",
+     "bytes": 41504334,
      "maxzoom": 14
     },
     {
@@ -2490,8 +2257,8 @@
       0.3222,
       45.5733
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-33.pmtiles",
-     "bytes": 38796003,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-33.pmtiles",
+     "bytes": 38858237,
      "maxzoom": 14
     },
     {
@@ -2503,8 +2270,8 @@
       4.1807,
       43.9707
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-34.pmtiles",
-     "bytes": 41553316,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-34.pmtiles",
+     "bytes": 41627836,
      "maxzoom": 14
     },
     {
@@ -2516,8 +2283,8 @@
       -1.0393,
       48.7121
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-35.pmtiles",
-     "bytes": 42291711,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-35.pmtiles",
+     "bytes": 42378701,
      "maxzoom": 14
     },
     {
@@ -2529,8 +2296,8 @@
       2.1947,
       47.2892
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-36.pmtiles",
-     "bytes": 33278358,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-36.pmtiles",
+     "bytes": 33547127,
      "maxzoom": 14
     },
     {
@@ -2542,8 +2309,8 @@
       1.3624,
       47.7061
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-37.pmtiles",
-     "bytes": 37161543,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-37.pmtiles",
+     "bytes": 37224596,
      "maxzoom": 14
     },
     {
@@ -2555,8 +2322,8 @@
       6.3697,
       45.88
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-38.pmtiles",
-     "bytes": 58080196,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-38.pmtiles",
+     "bytes": 58288096,
      "maxzoom": 14
     },
     {
@@ -2568,8 +2335,8 @@
       6.2066,
       47.2922
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-39.pmtiles",
-     "bytes": 39722265,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-39.pmtiles",
+     "bytes": 39731049,
      "maxzoom": 14
     },
     {
@@ -2581,8 +2348,8 @@
       0.1355,
       44.5298
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-40.pmtiles",
-     "bytes": 29959769,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-40.pmtiles",
+     "bytes": 29989892,
      "maxzoom": 14
     },
     {
@@ -2594,8 +2361,8 @@
       2.2586,
       48.1307
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-41.pmtiles",
-     "bytes": 27530086,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-41.pmtiles",
+     "bytes": 27555707,
      "maxzoom": 14
     },
     {
@@ -2607,8 +2374,8 @@
       4.7698,
       46.2762
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-42.pmtiles",
-     "bytes": 35962526,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-42.pmtiles",
+     "bytes": 36128894,
      "maxzoom": 14
     },
     {
@@ -2620,8 +2387,8 @@
       4.4782,
       45.4219
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-43.pmtiles",
-     "bytes": 34815344,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-43.pmtiles",
+     "bytes": 35102162,
      "maxzoom": 14
     },
     {
@@ -2633,8 +2400,8 @@
       -0.9238,
       47.8252
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-44.pmtiles",
-     "bytes": 53262082,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-44.pmtiles",
+     "bytes": 53390645,
      "maxzoom": 14
     },
     {
@@ -2646,8 +2413,8 @@
       3.1179,
       48.3391
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-45.pmtiles",
-     "bytes": 33249701,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-45.pmtiles",
+     "bytes": 33526773,
      "maxzoom": 14
     },
     {
@@ -2659,8 +2426,8 @@
       2.2053,
       45.045
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-46.pmtiles",
-     "bytes": 32355476,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-46.pmtiles",
+     "bytes": 32379602,
      "maxzoom": 14
     },
     {
@@ -2672,8 +2439,8 @@
       1.0772,
       44.7623
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-47.pmtiles",
-     "bytes": 26958666,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-47.pmtiles",
+     "bytes": 26965842,
      "maxzoom": 14
     },
     {
@@ -2685,8 +2452,8 @@
       3.994,
       44.9568
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-48.pmtiles",
-     "bytes": 18023640,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-48.pmtiles",
+     "bytes": 18117896,
      "maxzoom": 14
     },
     {
@@ -2698,8 +2465,8 @@
       0.2418,
       47.8095
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-49.pmtiles",
-     "bytes": 42800552,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-49.pmtiles",
+     "bytes": 42821108,
      "maxzoom": 14
     },
     {
@@ -2711,8 +2478,8 @@
       -0.7368,
       49.7264
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-50.pmtiles",
-     "bytes": 30276233,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-50.pmtiles",
+     "bytes": 30340568,
      "maxzoom": 14
     },
     {
@@ -2724,8 +2491,8 @@
       5.0341,
       49.4073
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-51.pmtiles",
-     "bytes": 28064113,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-51.pmtiles",
+     "bytes": 28110699,
      "maxzoom": 14
     },
     {
@@ -2737,8 +2504,8 @@
       5.8978,
       48.6933
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-52.pmtiles",
-     "bytes": 24241617,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-52.pmtiles",
+     "bytes": 24244422,
      "maxzoom": 14
     },
     {
@@ -2750,8 +2517,8 @@
       -0.0527,
       48.5613
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-53.pmtiles",
-     "bytes": 22895267,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-53.pmtiles",
+     "bytes": 22945383,
      "maxzoom": 14
     },
     {
@@ -2763,8 +2530,8 @@
       7.0887,
       49.5494
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-54.pmtiles",
-     "bytes": 32733641,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-54.pmtiles",
+     "bytes": 32766704,
      "maxzoom": 14
     },
     {
@@ -2776,8 +2543,8 @@
       5.8496,
       49.6088
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-55.pmtiles",
-     "bytes": 25057829,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-55.pmtiles",
+     "bytes": 25084793,
      "maxzoom": 14
     },
     {
@@ -2789,8 +2556,8 @@
       -2.0517,
       48.2075
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-56.pmtiles",
-     "bytes": 39300227,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-56.pmtiles",
+     "bytes": 39352598,
      "maxzoom": 14
     },
     {
@@ -2802,8 +2569,8 @@
       7.6449,
       49.4994
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-57.pmtiles",
-     "bytes": 39812816,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-57.pmtiles",
+     "bytes": 39917029,
      "maxzoom": 14
     },
     {
@@ -2815,8 +2582,8 @@
       4.2241,
       47.5788
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-58.pmtiles",
-     "bytes": 29670137,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-58.pmtiles",
+     "bytes": 29701000,
      "maxzoom": 14
     },
     {
@@ -2828,8 +2595,8 @@
       4.2103,
       51.0875
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-59.pmtiles",
-     "bytes": 54526814,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-59.pmtiles",
+     "bytes": 54824312,
      "maxzoom": 14
     },
     {
@@ -2841,8 +2608,8 @@
       3.1694,
       49.7656
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-60.pmtiles",
-     "bytes": 30237801,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-60.pmtiles",
+     "bytes": 30327493,
      "maxzoom": 14
     },
     {
@@ -2854,8 +2621,8 @@
       0.9798,
       48.9706
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-61.pmtiles",
-     "bytes": 27485901,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-61.pmtiles",
+     "bytes": 27499777,
      "maxzoom": 14
     },
     {
@@ -2867,8 +2634,8 @@
       3.1693,
       51.0143
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-62.pmtiles",
-     "bytes": 45752076,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-62.pmtiles",
+     "bytes": 45916040,
      "maxzoom": 14
     },
     {
@@ -2880,8 +2647,8 @@
       3.9692,
       46.2627
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-63.pmtiles",
-     "bytes": 45229179,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-63.pmtiles",
+     "bytes": 45523235,
      "maxzoom": 14
     },
     {
@@ -2893,8 +2660,8 @@
       0.0232,
       43.5921
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-64.pmtiles",
-     "bytes": 43544396,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-64.pmtiles",
+     "bytes": 43586579,
      "maxzoom": 14
     },
     {
@@ -2906,8 +2673,8 @@
       0.6449,
       43.6118
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-65.pmtiles",
-     "bytes": 39579343,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-65.pmtiles",
+     "bytes": 39599261,
      "maxzoom": 14
     },
     {
@@ -2919,8 +2686,8 @@
       3.1816,
       42.9138
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-66.pmtiles",
-     "bytes": 22975091,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-66.pmtiles",
+     "bytes": 22999486,
      "maxzoom": 14
     },
     {
@@ -2932,8 +2699,8 @@
       8.2003,
       49.0657
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-67.pmtiles",
-     "bytes": 39094080,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-67.pmtiles",
+     "bytes": 39179222,
      "maxzoom": 14
     },
     {
@@ -2945,8 +2712,8 @@
       7.6211,
       48.3034
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-68.pmtiles",
-     "bytes": 29577032,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-68.pmtiles",
+     "bytes": 29603799,
      "maxzoom": 14
     },
     {
@@ -2958,8 +2725,8 @@
       5.1569,
       46.2992
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-69.pmtiles",
-     "bytes": 41497996,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-69.pmtiles",
+     "bytes": 41525119,
      "maxzoom": 14
     },
     {
@@ -2971,8 +2738,8 @@
       6.836,
       48.0087
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-70.pmtiles",
-     "bytes": 26697425,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-70.pmtiles",
+     "bytes": 26710640,
      "maxzoom": 14
     },
     {
@@ -2984,8 +2751,8 @@
       5.4588,
       47.1553
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-71.pmtiles",
-     "bytes": 81121692,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-71.pmtiles",
+     "bytes": 81149858,
      "maxzoom": 14
     },
     {
@@ -2997,8 +2764,8 @@
       0.9129,
       48.4741
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-72.pmtiles",
-     "bytes": 39291852,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-72.pmtiles",
+     "bytes": 39312429,
      "maxzoom": 14
     },
     {
@@ -3010,8 +2777,8 @@
       7.1607,
       45.9388
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-73.pmtiles",
-     "bytes": 38403613,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-73.pmtiles",
+     "bytes": 38623357,
      "maxzoom": 14
     },
     {
@@ -3023,8 +2790,8 @@
       7.0221,
       46.4574
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-74.pmtiles",
-     "bytes": 40151101,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-74.pmtiles",
+     "bytes": 40306840,
      "maxzoom": 14
     },
     {
@@ -3036,8 +2803,8 @@
       2.4734,
       48.9012
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-75.pmtiles",
-     "bytes": 10153266,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-75.pmtiles",
+     "bytes": 10158267,
      "maxzoom": 14
     },
     {
@@ -3049,8 +2816,8 @@
       1.7695,
       50.0657
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-76.pmtiles",
-     "bytes": 32329258,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-76.pmtiles",
+     "bytes": 32369894,
      "maxzoom": 14
     },
     {
@@ -3062,8 +2829,8 @@
       3.5378,
       49.1062
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-77.pmtiles",
-     "bytes": 32341921,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-77.pmtiles",
+     "bytes": 32364690,
      "maxzoom": 14
     },
     {
@@ -3075,8 +2842,8 @@
       2.2265,
       49.0826
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-78.pmtiles",
-     "bytes": 21930943,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-78.pmtiles",
+     "bytes": 21996842,
      "maxzoom": 14
     },
     {
@@ -3088,8 +2855,8 @@
       0.2047,
       47.1006
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-79.pmtiles",
-     "bytes": 33162622,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-79.pmtiles",
+     "bytes": 33168348,
      "maxzoom": 14
     },
     {
@@ -3101,8 +2868,8 @@
       3.1931,
       50.3757
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-80.pmtiles",
-     "bytes": 28193481,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-80.pmtiles",
+     "bytes": 28213259,
      "maxzoom": 14
     },
     {
@@ -3114,8 +2881,8 @@
       2.9345,
       44.1945
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-81.pmtiles",
-     "bytes": 26255927,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-81.pmtiles",
+     "bytes": 26642743,
      "maxzoom": 14
     },
     {
@@ -3127,8 +2894,8 @@
       1.9774,
       44.3927
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-82.pmtiles",
-     "bytes": 20670237,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-82.pmtiles",
+     "bytes": 20680571,
      "maxzoom": 14
     },
     {
@@ -3140,8 +2907,8 @@
       6.9332,
       43.8065
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-83.pmtiles",
-     "bytes": 28279778,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-83.pmtiles",
+     "bytes": 28350042,
      "maxzoom": 14
     },
     {
@@ -3153,8 +2920,8 @@
       5.7538,
       44.4289
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-84.pmtiles",
-     "bytes": 31679094,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-84.pmtiles",
+     "bytes": 31721712,
      "maxzoom": 14
     },
     {
@@ -3166,8 +2933,8 @@
       -0.5553,
       47.0763
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-85.pmtiles",
-     "bytes": 41445324,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-85.pmtiles",
+     "bytes": 41462026,
      "maxzoom": 14
     },
     {
@@ -3179,8 +2946,8 @@
       1.1947,
       47.1606
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-86.pmtiles",
-     "bytes": 29323988,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-86.pmtiles",
+     "bytes": 29387809,
      "maxzoom": 14
     },
     {
@@ -3192,8 +2959,8 @@
       1.9094,
       46.3971
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-87.pmtiles",
-     "bytes": 30120804,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-87.pmtiles",
+     "bytes": 30181150,
      "maxzoom": 14
     },
     {
@@ -3205,8 +2972,8 @@
       7.209,
       48.5234
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-88.pmtiles",
-     "bytes": 34193060,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-88.pmtiles",
+     "bytes": 34211835,
      "maxzoom": 14
     },
     {
@@ -3218,8 +2985,8 @@
       4.3411,
       48.4117
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-89.pmtiles",
-     "bytes": 30962475,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-89.pmtiles",
+     "bytes": 31101116,
      "maxzoom": 14
     },
     {
@@ -3231,8 +2998,8 @@
       7.1515,
       47.8242
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-90.pmtiles",
-     "bytes": 12226494,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-90.pmtiles",
+     "bytes": 12229395,
      "maxzoom": 14
     },
     {
@@ -3244,8 +3011,8 @@
       2.576,
       48.7761
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-91.pmtiles",
-     "bytes": 20546884,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-91.pmtiles",
+     "bytes": 20568105,
      "maxzoom": 14
     },
     {
@@ -3257,8 +3024,8 @@
       2.332,
       48.9581
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-92.pmtiles",
-     "bytes": 11144263,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-92.pmtiles",
+     "bytes": 11163395,
      "maxzoom": 14
     },
     {
@@ -3270,8 +3037,8 @@
       2.5924,
       49.0098
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-93.pmtiles",
-     "bytes": 11505022,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-93.pmtiles",
+     "bytes": 11545332,
      "maxzoom": 14
     },
     {
@@ -3283,8 +3050,8 @@
       2.599,
       48.8592
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-94.pmtiles",
-     "bytes": 9881746,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-94.pmtiles",
+     "bytes": 9893844,
      "maxzoom": 14
     },
     {
@@ -3296,8 +3063,8 @@
       2.5833,
       49.2307
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-95.pmtiles",
-     "bytes": 19265594,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-95.pmtiles",
+     "bytes": 19348020,
      "maxzoom": 14
     },
     {
@@ -3309,8 +3076,8 @@
       -51.649,
       5.7448
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-GF.pmtiles",
-     "bytes": 17141005,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-GF.pmtiles",
+     "bytes": 17185872,
      "maxzoom": 14
     },
     {
@@ -3322,8 +3089,8 @@
       -60.9892,
       16.5131
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-GP.pmtiles",
-     "bytes": 7051678,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-GP.pmtiles",
+     "bytes": 7059281,
      "maxzoom": 14
     },
     {
@@ -3335,8 +3102,8 @@
       -60.8104,
       14.8769
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-MQ.pmtiles",
-     "bytes": 4555790,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-MQ.pmtiles",
+     "bytes": 4557455,
      "maxzoom": 14
     },
     {
@@ -3348,8 +3115,8 @@
       55.8545,
       -20.8614
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-RE.pmtiles",
-     "bytes": 8383457,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-RE.pmtiles",
+     "bytes": 8393190,
      "maxzoom": 14
     },
     {
@@ -3361,24 +3128,11 @@
       45.2909,
       -12.6472
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/FR-YT.pmtiles",
-     "bytes": 3918344,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/FR-YT.pmtiles",
+     "bytes": 3918924,
      "maxzoom": 14
     }
    ]
-  },
-  {
-   "code": "GA",
-   "name": "Gabon",
-   "bbox": [
-    8.6956,
-    -3.9369,
-    14.499,
-    2.3225
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GA.pmtiles",
-   "bytes": 42031342,
-   "maxzoom": 14
   },
   {
    "code": "GB",
@@ -3389,8 +3143,8 @@
     1.7712,
     60.8479
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GB.pmtiles",
-   "bytes": 1288499847,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GB.pmtiles",
+   "bytes": 1292034719,
    "maxzoom": 14
   },
   {
@@ -3402,8 +3156,8 @@
     -61.4216,
     12.5297
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GD.pmtiles",
-   "bytes": 1402338,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GD.pmtiles",
+   "bytes": 1402434,
    "maxzoom": 14
   },
   {
@@ -3415,8 +3169,8 @@
     46.6948,
     43.5758
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GE.pmtiles",
-   "bytes": 107148381,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GE.pmtiles",
+   "bytes": 107459208,
    "maxzoom": 14
   },
   {
@@ -3428,8 +3182,8 @@
     -2.1703,
     49.7314
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GG.pmtiles",
-   "bytes": 1479139,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GG.pmtiles",
+   "bytes": 1479516,
    "maxzoom": 14
   },
   {
@@ -3441,8 +3195,8 @@
     1.188,
     11.1629
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GH.pmtiles",
-   "bytes": 71273572,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GH.pmtiles",
+   "bytes": 71517643,
    "maxzoom": 14
   },
   {
@@ -3454,8 +3208,8 @@
     -5.3388,
     36.1411
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GI.pmtiles",
-   "bytes": 760985,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GI.pmtiles",
+   "bytes": 761214,
    "maxzoom": 14
   },
   {
@@ -3467,8 +3221,8 @@
     -11.3768,
     83.6341
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GL.pmtiles",
-   "bytes": 173069480,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GL.pmtiles",
+   "bytes": 173100980,
    "maxzoom": 14
   },
   {
@@ -3480,8 +3234,8 @@
     -13.8187,
     13.82
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GM.pmtiles",
-   "bytes": 11446093,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GM.pmtiles",
+   "bytes": 11447245,
    "maxzoom": 14
   },
   {
@@ -3493,8 +3247,8 @@
     -7.6624,
     12.6734
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GN.pmtiles",
-   "bytes": 84205739,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GN.pmtiles",
+   "bytes": 84303836,
    "maxzoom": 14
   },
   {
@@ -3506,8 +3260,8 @@
     11.3363,
     3.7724
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GQ.pmtiles",
-   "bytes": 7801096,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GQ.pmtiles",
+   "bytes": 7810446,
    "maxzoom": 14
   },
   {
@@ -3519,21 +3273,8 @@
     28.2398,
     41.7505
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GR.pmtiles",
-   "bytes": 262476877,
-   "maxzoom": 14
-  },
-  {
-   "code": "GS",
-   "name": "South Georgia and the South Sandwich Islands",
-   "bbox": [
-    -38.087,
-    -59.4728,
-    -26.2393,
-    -53.9724
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GS.pmtiles",
-   "bytes": 3072300,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GR.pmtiles",
+   "bytes": 263248180,
    "maxzoom": 14
   },
   {
@@ -3545,8 +3286,8 @@
     -88.2209,
     17.816
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GT.pmtiles",
-   "bytes": 58128481,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GT.pmtiles",
+   "bytes": 58138428,
    "maxzoom": 14
   },
   {
@@ -3558,8 +3299,8 @@
     144.9522,
     13.6541
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GU.pmtiles",
-   "bytes": 1650708,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GU.pmtiles",
+   "bytes": 1650987,
    "maxzoom": 14
   },
   {
@@ -3571,8 +3312,8 @@
     -13.6607,
     12.6794
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GW.pmtiles",
-   "bytes": 14371810,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GW.pmtiles",
+   "bytes": 14380235,
    "maxzoom": 14
   },
   {
@@ -3584,8 +3325,8 @@
     -56.4818,
     8.558
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/GY.pmtiles",
-   "bytes": 16522449,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/GY.pmtiles",
+   "bytes": 16528235,
    "maxzoom": 14
   },
   {
@@ -3597,8 +3338,8 @@
     114.4013,
     22.5639
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/HK.pmtiles",
-   "bytes": 15577253,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/HK.pmtiles",
+   "bytes": 15594438,
    "maxzoom": 14
   },
   {
@@ -3610,8 +3351,8 @@
     73.8122,
     -52.9616
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/HM.pmtiles",
-   "bytes": 376686,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/HM.pmtiles",
+   "bytes": 376656,
    "maxzoom": 14
   },
   {
@@ -3623,8 +3364,8 @@
     -83.1304,
     17.4186
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/HN.pmtiles",
-   "bytes": 45534949,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/HN.pmtiles",
+   "bytes": 45547405,
    "maxzoom": 14
   },
   {
@@ -3636,8 +3377,8 @@
     19.4078,
     46.547
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/HR.pmtiles",
-   "bytes": 209896008,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/HR.pmtiles",
+   "bytes": 210438368,
    "maxzoom": 14
   },
   {
@@ -3649,8 +3390,8 @@
     -71.6391,
     20.0898
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/HT.pmtiles",
-   "bytes": 21822805,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/HT.pmtiles",
+   "bytes": 21830230,
    "maxzoom": 14
   },
   {
@@ -3662,8 +3403,8 @@
     22.8776,
     48.5692
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/HU.pmtiles",
-   "bytes": 249505164,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/HU.pmtiles",
+   "bytes": 251100479,
    "maxzoom": 14
   },
   {
@@ -3675,21 +3416,8 @@
     140.9776,
     5.9101
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ID.pmtiles",
-   "bytes": 708298736,
-   "maxzoom": 14
-  },
-  {
-   "code": "IE",
-   "name": "Ireland",
-   "bbox": [
-    -10.4782,
-    51.4457,
-    -5.9935,
-    55.3864
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IE.pmtiles",
-   "bytes": 223562887,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ID.pmtiles",
+   "bytes": 709300724,
    "maxzoom": 14
   },
   {
@@ -3701,8 +3429,8 @@
     35.8881,
     33.4067
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IL.pmtiles",
-   "bytes": 59687535,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IL.pmtiles",
+   "bytes": 59900740,
    "maxzoom": 14
   },
   {
@@ -3714,8 +3442,8 @@
     -4.3119,
     54.419
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IM.pmtiles",
-   "bytes": 5436831,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IM.pmtiles",
+   "bytes": 5440497,
    "maxzoom": 14
   },
   {
@@ -3727,8 +3455,8 @@
     97.3623,
     35.4954
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IN.pmtiles",
-   "bytes": 1603136823,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IN.pmtiles",
+   "bytes": 1606048494,
    "maxzoom": 14
   },
   {
@@ -3740,8 +3468,8 @@
     72.4946,
     -5.227
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IO.pmtiles",
-   "bytes": 490401,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IO.pmtiles",
+   "bytes": 490457,
    "maxzoom": 14
   },
   {
@@ -3753,8 +3481,8 @@
     48.5593,
     37.3755
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IQ.pmtiles",
-   "bytes": 119619370,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IQ.pmtiles",
+   "bytes": 120214021,
    "maxzoom": 14
   },
   {
@@ -3766,8 +3494,8 @@
     63.3196,
     39.7715
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IR.pmtiles",
-   "bytes": 367359180,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IR.pmtiles",
+   "bytes": 367640456,
    "maxzoom": 14
   },
   {
@@ -3779,8 +3507,8 @@
     -13.5029,
     66.5642
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IS.pmtiles",
-   "bytes": 149455867,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IS.pmtiles",
+   "bytes": 149577581,
    "maxzoom": 14
   },
   {
@@ -3792,8 +3520,8 @@
     18.5174,
     47.0852
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/IT.pmtiles",
-   "bytes": 1324795508,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/IT.pmtiles",
+   "bytes": 1327983426,
    "maxzoom": 14
   },
   {
@@ -3805,8 +3533,8 @@
     -2.0083,
     49.267
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/JE.pmtiles",
-   "bytes": 1994254,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/JE.pmtiles",
+   "bytes": 1994220,
    "maxzoom": 14
   },
   {
@@ -3818,8 +3546,8 @@
     -76.188,
     18.5251
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/JM.pmtiles",
-   "bytes": 13124746,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/JM.pmtiles",
+   "bytes": 13126907,
    "maxzoom": 14
   },
   {
@@ -3831,21 +3559,8 @@
     39.292,
     33.3717
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/JO.pmtiles",
-   "bytes": 27154335,
-   "maxzoom": 14
-  },
-  {
-   "code": "JP",
-   "name": "Japan",
-   "bbox": [
-    122.9382,
-    24.2121,
-    153.9856,
-    45.5204
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/JP.pmtiles",
-   "bytes": 1162849932,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/JO.pmtiles",
+   "bytes": 27398956,
    "maxzoom": 14
   },
   {
@@ -3857,8 +3572,8 @@
     41.885,
     5.0304
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KE.pmtiles",
-   "bytes": 148480880,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KE.pmtiles",
+   "bytes": 148748222,
    "maxzoom": 14
   },
   {
@@ -3870,8 +3585,8 @@
     80.2576,
     43.2617
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KG.pmtiles",
-   "bytes": 98282042,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KG.pmtiles",
+   "bytes": 98464703,
    "maxzoom": 14
   },
   {
@@ -3883,8 +3598,8 @@
     107.6105,
     14.7046
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KH.pmtiles",
-   "bytes": 43710074,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KH.pmtiles",
+   "bytes": 43904755,
    "maxzoom": 14
   },
   {
@@ -3896,8 +3611,8 @@
     176.8509,
     4.7231
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KI.pmtiles",
-   "bytes": 1889478,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KI.pmtiles",
+   "bytes": 1889854,
    "maxzoom": 14
   },
   {
@@ -3909,8 +3624,8 @@
     44.5291,
     -11.3613
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KM.pmtiles",
-   "bytes": 1952531,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KM.pmtiles",
+   "bytes": 1955138,
    "maxzoom": 14
   },
   {
@@ -3922,8 +3637,8 @@
     -62.5368,
     17.4158
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KN.pmtiles",
-   "bytes": 1351333,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KN.pmtiles",
+   "bytes": 1352031,
    "maxzoom": 14
   },
   {
@@ -3935,8 +3650,8 @@
     130.7,
     43.0103
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KP.pmtiles",
-   "bytes": 104084528,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KP.pmtiles",
+   "bytes": 104265341,
    "maxzoom": 14
   },
   {
@@ -3948,8 +3663,8 @@
     131.8625,
     38.6243
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KR.pmtiles",
-   "bytes": 261423611,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KR.pmtiles",
+   "bytes": 262609233,
    "maxzoom": 14
   },
   {
@@ -3961,8 +3676,8 @@
     48.4328,
     30.0982
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KW.pmtiles",
-   "bytes": 9927033,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KW.pmtiles",
+   "bytes": 9936553,
    "maxzoom": 14
   },
   {
@@ -3974,8 +3689,8 @@
     -79.7266,
     19.7576
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KY.pmtiles",
-   "bytes": 1280734,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KY.pmtiles",
+   "bytes": 1281373,
    "maxzoom": 14
   },
   {
@@ -3987,21 +3702,8 @@
     87.3238,
     55.4346
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/KZ.pmtiles",
-   "bytes": 350792183,
-   "maxzoom": 14
-  },
-  {
-   "code": "LA",
-   "name": "Laos",
-   "bbox": [
-    100.0971,
-    13.9155,
-    107.6644,
-    22.496
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LA.pmtiles",
-   "bytes": 69655013,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/KZ.pmtiles",
+   "bytes": 351973722,
    "maxzoom": 14
   },
   {
@@ -4013,8 +3715,8 @@
     36.6041,
     34.6875
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LB.pmtiles",
-   "bytes": 29252348,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LB.pmtiles",
+   "bytes": 29459816,
    "maxzoom": 14
   },
   {
@@ -4026,8 +3728,8 @@
     -60.883,
     14.1119
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LC.pmtiles",
-   "bytes": 2192007,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LC.pmtiles",
+   "bytes": 2193452,
    "maxzoom": 14
   },
   {
@@ -4039,8 +3741,8 @@
     9.6157,
     47.2628
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LI.pmtiles",
-   "bytes": 4383725,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LI.pmtiles",
+   "bytes": 4397813,
    "maxzoom": 14
   },
   {
@@ -4052,8 +3754,8 @@
     81.8903,
     9.8296
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LK.pmtiles",
-   "bytes": 69609711,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LK.pmtiles",
+   "bytes": 69970586,
    "maxzoom": 14
   },
   {
@@ -4065,8 +3767,8 @@
     -7.3841,
     8.5654
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LR.pmtiles",
-   "bytes": 23173860,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LR.pmtiles",
+   "bytes": 23183223,
    "maxzoom": 14
   },
   {
@@ -4078,8 +3780,8 @@
     29.4359,
     -28.5708
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LS.pmtiles",
-   "bytes": 75922641,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LS.pmtiles",
+   "bytes": 76141587,
    "maxzoom": 14
   },
   {
@@ -4091,8 +3793,8 @@
     26.8007,
     56.4426
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LT.pmtiles",
-   "bytes": 230683130,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LT.pmtiles",
+   "bytes": 231053395,
    "maxzoom": 14
   },
   {
@@ -4104,8 +3806,8 @@
     6.5026,
     50.175
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LU.pmtiles",
-   "bytes": 40341131,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LU.pmtiles",
+   "bytes": 40477710,
    "maxzoom": 14
   },
   {
@@ -4117,8 +3819,8 @@
     28.2173,
     58.0751
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LV.pmtiles",
-   "bytes": 151893757,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LV.pmtiles",
+   "bytes": 152246217,
    "maxzoom": 14
   },
   {
@@ -4130,8 +3832,8 @@
     25.1563,
     33.1812
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/LY.pmtiles",
-   "bytes": 70754382,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/LY.pmtiles",
+   "bytes": 70793694,
    "maxzoom": 14
   },
   {
@@ -4143,21 +3845,8 @@
     -1.032,
     35.9265
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MA.pmtiles",
-   "bytes": 206598370,
-   "maxzoom": 14
-  },
-  {
-   "code": "MC",
-   "name": "Monaco",
-   "bbox": [
-    7.3658,
-    43.718,
-    7.4375,
-    43.7635
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MC.pmtiles",
-   "bytes": 1896638,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MA.pmtiles",
+   "bytes": 207027114,
    "maxzoom": 14
   },
   {
@@ -4169,8 +3858,8 @@
     30.1316,
     48.486
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MD.pmtiles",
-   "bytes": 78563582,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MD.pmtiles",
+   "bytes": 78615668,
    "maxzoom": 14
   },
   {
@@ -4182,8 +3871,8 @@
     20.3552,
     43.5479
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ME.pmtiles",
-   "bytes": 40743835,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ME.pmtiles",
+   "bytes": 40857539,
    "maxzoom": 14
   },
   {
@@ -4195,8 +3884,8 @@
     -63.0107,
     18.1221
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MF.pmtiles",
-   "bytes": 1133565,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MF.pmtiles",
+   "bytes": 1134596,
    "maxzoom": 14
   },
   {
@@ -4208,8 +3897,8 @@
     50.5039,
     -11.9436
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MG.pmtiles",
-   "bytes": 284338774,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MG.pmtiles",
+   "bytes": 285013506,
    "maxzoom": 14
   },
   {
@@ -4221,8 +3910,8 @@
     172.0298,
     14.6105
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MH.pmtiles",
-   "bytes": 885927,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MH.pmtiles",
+   "bytes": 886329,
    "maxzoom": 14
   },
   {
@@ -4234,8 +3923,8 @@
     23.0096,
     42.3703
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MK.pmtiles",
-   "bytes": 39482238,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MK.pmtiles",
+   "bytes": 39545282,
    "maxzoom": 14
   },
   {
@@ -4247,8 +3936,8 @@
     4.2356,
     24.9951
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ML.pmtiles",
-   "bytes": 198543555,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ML.pmtiles",
+   "bytes": 198613341,
    "maxzoom": 14
   },
   {
@@ -4260,8 +3949,8 @@
     101.1739,
     28.5385
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MM.pmtiles",
-   "bytes": 242796318,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MM.pmtiles",
+   "bytes": 243368659,
    "maxzoom": 14
   },
   {
@@ -4273,8 +3962,8 @@
     119.907,
     52.1296
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MN.pmtiles",
-   "bytes": 107949133,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MN.pmtiles",
+   "bytes": 108087246,
    "maxzoom": 14
   },
   {
@@ -4286,8 +3975,8 @@
     113.5875,
     22.2208
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MO.pmtiles",
-   "bytes": 2534304,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MO.pmtiles",
+   "bytes": 2539165,
    "maxzoom": 14
   },
   {
@@ -4299,21 +3988,8 @@
     145.8689,
     20.5554
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MP.pmtiles",
-   "bytes": 1200728,
-   "maxzoom": 14
-  },
-  {
-   "code": "MR",
-   "name": "Mauritania",
-   "bbox": [
-    -17.0812,
-    14.7344,
-    -4.8216,
-    27.2854
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MR.pmtiles",
-   "bytes": 38864736,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MP.pmtiles",
+   "bytes": 1200685,
    "maxzoom": 14
   },
   {
@@ -4325,8 +4001,8 @@
     -62.1405,
     16.8193
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MS.pmtiles",
-   "bytes": 667517,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MS.pmtiles",
+   "bytes": 668747,
    "maxzoom": 14
   },
   {
@@ -4338,8 +4014,8 @@
     14.5671,
     36.0756
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MT.pmtiles",
-   "bytes": 4299793,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MT.pmtiles",
+   "bytes": 4274905,
    "maxzoom": 14
   },
   {
@@ -4351,8 +4027,8 @@
     63.4939,
     -10.3239
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MU.pmtiles",
-   "bytes": 7881379,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MU.pmtiles",
+   "bytes": 7896509,
    "maxzoom": 14
   },
   {
@@ -4364,8 +4040,8 @@
     73.7532,
     7.1072
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MV.pmtiles",
-   "bytes": 2287502,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MV.pmtiles",
+   "bytes": 2289396,
    "maxzoom": 14
   },
   {
@@ -4377,8 +4053,8 @@
     35.9043,
     -9.3812
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MW.pmtiles",
-   "bytes": 59520726,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MW.pmtiles",
+   "bytes": 59604735,
    "maxzoom": 14
   },
   {
@@ -4390,8 +4066,8 @@
     -86.7006,
     32.7128
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MX.pmtiles",
-   "bytes": 597142397,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MX.pmtiles",
+   "bytes": 597904897,
    "maxzoom": 14
   },
   {
@@ -4403,8 +4079,8 @@
     119.2781,
     7.3558
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MY.pmtiles",
-   "bytes": 158543151,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MY.pmtiles",
+   "bytes": 159633757,
    "maxzoom": 14
   },
   {
@@ -4416,8 +4092,8 @@
     40.848,
     -10.469
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/MZ.pmtiles",
-   "bytes": 117726364,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/MZ.pmtiles",
+   "bytes": 118018143,
    "maxzoom": 14
   },
   {
@@ -4429,8 +4105,8 @@
     25.2598,
     -16.9511
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NA.pmtiles",
-   "bytes": 74750530,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NA.pmtiles",
+   "bytes": 75006769,
    "maxzoom": 14
   },
   {
@@ -4442,8 +4118,8 @@
     171.3438,
     -19.6237
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NC.pmtiles",
-   "bytes": 11007591,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NC.pmtiles",
+   "bytes": 11075899,
    "maxzoom": 14
   },
   {
@@ -4455,21 +4131,8 @@
     15.9703,
     23.5174
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NE.pmtiles",
-   "bytes": 85281905,
-   "maxzoom": 14
-  },
-  {
-   "code": "NF",
-   "name": "Norfolk Island",
-   "bbox": [
-    167.9121,
-    -29.08,
-    167.9963,
-    -28.9975
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NF.pmtiles",
-   "bytes": 363456,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NE.pmtiles",
+   "bytes": 85756901,
    "maxzoom": 14
   },
   {
@@ -4481,8 +4144,8 @@
     14.6699,
     13.8803
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NG.pmtiles",
-   "bytes": 310125137,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NG.pmtiles",
+   "bytes": 310679247,
    "maxzoom": 14
   },
   {
@@ -4494,8 +4157,8 @@
     -82.7257,
     15.031
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NI.pmtiles",
-   "bytes": 64857391,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NI.pmtiles",
+   "bytes": 65377640,
    "maxzoom": 14
   },
   {
@@ -4507,8 +4170,8 @@
     7.1985,
     53.5581
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NL.pmtiles",
-   "bytes": 485658187,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NL.pmtiles",
+   "bytes": 486284780,
    "maxzoom": 14
   },
   {
@@ -4520,8 +4183,8 @@
     33.6404,
     80.7701
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NO.pmtiles",
-   "bytes": 1609232328,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NO.pmtiles",
+   "bytes": 1612350014,
    "maxzoom": 14
   },
   {
@@ -4533,8 +4196,8 @@
     88.1691,
     30.4169
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NP.pmtiles",
-   "bytes": 244396556,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NP.pmtiles",
+   "bytes": 244631704,
    "maxzoom": 14
   },
   {
@@ -4546,8 +4209,8 @@
     166.9583,
     -0.4904
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NR.pmtiles",
-   "bytes": 365299,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NR.pmtiles",
+   "bytes": 365207,
    "maxzoom": 14
   },
   {
@@ -4559,8 +4222,8 @@
     -169.7829,
     -18.964
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NU.pmtiles",
-   "bytes": 487157,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NU.pmtiles",
+   "bytes": 487178,
    "maxzoom": 14
   },
   {
@@ -4572,8 +4235,8 @@
     178.8439,
     -8.5432
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/NZ.pmtiles",
-   "bytes": 310688334,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/NZ.pmtiles",
+   "bytes": 310940953,
    "maxzoom": 14
   },
   {
@@ -4585,8 +4248,8 @@
     59.8446,
     26.386
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/OM.pmtiles",
-   "bytes": 36998582,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/OM.pmtiles",
+   "bytes": 37062099,
    "maxzoom": 14
   },
   {
@@ -4598,8 +4261,8 @@
     -77.1633,
     9.6293
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PA.pmtiles",
-   "bytes": 37408216,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PA.pmtiles",
+   "bytes": 37523222,
    "maxzoom": 14
   },
   {
@@ -4611,21 +4274,8 @@
     -68.6843,
     -0.0291
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PE.pmtiles",
-   "bytes": 255580950,
-   "maxzoom": 14
-  },
-  {
-   "code": "PF",
-   "name": "French Polynesia",
-   "bbox": [
-    -154.537,
-    -27.6412,
-    -134.943,
-    -7.9501
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PF.pmtiles",
-   "bytes": 7251937,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PE.pmtiles",
+   "bytes": 258461178,
    "maxzoom": 14
   },
   {
@@ -4637,8 +4287,8 @@
     155.9675,
     -1.3464
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PG.pmtiles",
-   "bytes": 74557190,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PG.pmtiles",
+   "bytes": 74812923,
    "maxzoom": 14
   },
   {
@@ -4650,8 +4300,8 @@
     126.6177,
     21.1224
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PH.pmtiles",
-   "bytes": 282014903,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PH.pmtiles",
+   "bytes": 283381680,
    "maxzoom": 14
   },
   {
@@ -4663,8 +4313,8 @@
     77.049,
     37.0545
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PK.pmtiles",
-   "bytes": 229095651,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PK.pmtiles",
+   "bytes": 229518812,
    "maxzoom": 14
   },
   {
@@ -4676,8 +4326,8 @@
     24.1432,
     54.8383
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PL.pmtiles",
-   "bytes": 1426059927,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PL.pmtiles",
+   "bytes": 1430752902,
    "maxzoom": 14
   },
   {
@@ -4689,8 +4339,8 @@
     -56.1448,
     47.1413
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PM.pmtiles",
-   "bytes": 1998766,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PM.pmtiles",
+   "bytes": 2002619,
    "maxzoom": 14
   },
   {
@@ -4702,8 +4352,8 @@
     -124.7781,
     -23.9244
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PN.pmtiles",
-   "bytes": 225299,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PN.pmtiles",
+   "bytes": 225505,
    "maxzoom": 14
   },
   {
@@ -4715,8 +4365,8 @@
     -65.2446,
     18.5228
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PR.pmtiles",
-   "bytes": 24604613,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PR.pmtiles",
+   "bytes": 24640956,
    "maxzoom": 14
   },
   {
@@ -4728,8 +4378,8 @@
     35.5725,
     32.5426
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PS.pmtiles",
-   "bytes": 21263043,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PS.pmtiles",
+   "bytes": 21527850,
    "maxzoom": 14
   },
   {
@@ -4741,8 +4391,8 @@
     -6.2059,
     42.1536
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PT.pmtiles",
-   "bytes": 298074353,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PT.pmtiles",
+   "bytes": 298709446,
    "maxzoom": 14
   },
   {
@@ -4754,8 +4404,8 @@
     134.7273,
     8.0966
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PW.pmtiles",
-   "bytes": 1485256,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PW.pmtiles",
+   "bytes": 1485660,
    "maxzoom": 14
   },
   {
@@ -4767,21 +4417,8 @@
     -54.2453,
     -19.2867
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/PY.pmtiles",
-   "bytes": 92119443,
-   "maxzoom": 14
-  },
-  {
-   "code": "QA",
-   "name": "Qatar",
-   "bbox": [
-    50.751,
-    24.5599,
-    51.6165,
-    26.1601
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/QA.pmtiles",
-   "bytes": 13042436,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/PY.pmtiles",
+   "bytes": 92399470,
    "maxzoom": 14
   },
   {
@@ -4793,8 +4430,8 @@
     29.6996,
     48.2748
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RO.pmtiles",
-   "bytes": 386214130,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RO.pmtiles",
+   "bytes": 386709425,
    "maxzoom": 14
   },
   {
@@ -4806,8 +4443,8 @@
     22.9846,
     46.1739
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RS.pmtiles",
-   "bytes": 176585292,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RS.pmtiles",
+   "bytes": 177340099,
    "maxzoom": 14
   },
   {
@@ -4829,8 +4466,8 @@
       40.7541,
       45.1935
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-AD.pmtiles",
-     "bytes": 17363415,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-AD.pmtiles",
+     "bytes": 17419117,
      "maxzoom": 14
     },
     {
@@ -4842,8 +4479,8 @@
       89.8692,
       52.6678
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-AL.pmtiles",
-     "bytes": 88794360,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-AL.pmtiles",
+     "bytes": 88813868,
      "maxzoom": 14
     },
     {
@@ -4855,8 +4492,8 @@
       87.1875,
       54.488
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ALT.pmtiles",
-     "bytes": 186075024,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ALT.pmtiles",
+     "bytes": 186153027,
      "maxzoom": 14
     },
     {
@@ -4868,8 +4505,8 @@
       134.9564,
       57.0407
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-AMU.pmtiles",
-     "bytes": 52306990,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-AMU.pmtiles",
+     "bytes": 52652375,
      "maxzoom": 14
     },
     {
@@ -4881,8 +4518,8 @@
       69.0339,
       81.8587
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ARK.pmtiles",
-     "bytes": 217845750,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ARK.pmtiles",
+     "bytes": 217976951,
      "maxzoom": 14
     },
     {
@@ -4894,8 +4531,8 @@
       49.306,
       48.8689
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-AST.pmtiles",
-     "bytes": 26835307,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-AST.pmtiles",
+     "bytes": 26842503,
      "maxzoom": 14
     },
     {
@@ -4907,8 +4544,8 @@
       59.9746,
       56.5384
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-BA.pmtiles",
-     "bytes": 156350340,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-BA.pmtiles",
+     "bytes": 156730857,
      "maxzoom": 14
     },
     {
@@ -4920,8 +4557,8 @@
       39.2724,
       51.4216
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-BEL.pmtiles",
-     "bytes": 50232521,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-BEL.pmtiles",
+     "bytes": 50266309,
      "maxzoom": 14
     },
     {
@@ -4933,8 +4570,8 @@
       35.3139,
       54.0327
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-BRY.pmtiles",
-     "bytes": 40059264,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-BRY.pmtiles",
+     "bytes": 40222710,
      "maxzoom": 14
     },
     {
@@ -4946,8 +4583,8 @@
       116.9275,
       57.2435
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-BU.pmtiles",
-     "bytes": 66304035,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-BU.pmtiles",
+     "bytes": 66306671,
      "maxzoom": 14
     },
     {
@@ -4959,8 +4596,8 @@
       46.6755,
       44.0152
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-CE.pmtiles",
-     "bytes": 18305079,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-CE.pmtiles",
+     "bytes": 18403590,
      "maxzoom": 14
     },
     {
@@ -4972,8 +4609,8 @@
       63.3404,
       56.3758
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-CHE.pmtiles",
-     "bytes": 99635965,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-CHE.pmtiles",
+     "bytes": 99761920,
      "maxzoom": 14
     },
     {
@@ -4985,8 +4622,8 @@
       180,
       71.6
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-CHU.pmtiles",
-     "bytes": 150683313,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-CHU.pmtiles",
+     "bytes": 161819020,
      "maxzoom": 14
     },
     {
@@ -4998,8 +4635,8 @@
       48.4124,
       56.3352
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-CU.pmtiles",
-     "bytes": 31456124,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-CU.pmtiles",
+     "bytes": 31562581,
      "maxzoom": 14
     },
     {
@@ -5011,8 +4648,8 @@
       48.5789,
       45.0005
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-DA.pmtiles",
-     "bytes": 39185257,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-DA.pmtiles",
+     "bytes": 39208858,
      "maxzoom": 14
     },
     {
@@ -5024,8 +4661,8 @@
       45.1802,
       43.6198
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-IN.pmtiles",
-     "bytes": 6628358,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-IN.pmtiles",
+     "bytes": 6632036,
      "maxzoom": 14
     },
     {
@@ -5037,8 +4674,8 @@
       119.1328,
       64.2997
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-IRK.pmtiles",
-     "bytes": 142677276,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-IRK.pmtiles",
+     "bytes": 143180580,
      "maxzoom": 14
     },
     {
@@ -5050,8 +4687,8 @@
       43.8633,
       57.7499
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-IVA.pmtiles",
-     "bytes": 38485742,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-IVA.pmtiles",
+     "bytes": 38492794,
      "maxzoom": 14
     },
     {
@@ -5063,8 +4700,8 @@
       174.5124,
       64.9343
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KAM.pmtiles",
-     "bytes": 83433433,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KAM.pmtiles",
+     "bytes": 92427453,
      "maxzoom": 14
     },
     {
@@ -5076,8 +4713,8 @@
       44.4337,
       43.9986
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KB.pmtiles",
-     "bytes": 19555176,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KB.pmtiles",
+     "bytes": 19595897,
      "maxzoom": 14
     },
     {
@@ -5089,8 +4726,8 @@
       42.6832,
       44.4948
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KC.pmtiles",
-     "bytes": 29309505,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KC.pmtiles",
+     "bytes": 29318361,
      "maxzoom": 14
     },
     {
@@ -5102,8 +4739,8 @@
       41.7294,
       46.863
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KDA.pmtiles",
-     "bytes": 114968271,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KDA.pmtiles",
+     "bytes": 115337657,
      "maxzoom": 14
     },
     {
@@ -5115,8 +4752,8 @@
       89.449,
       56.833
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KEM.pmtiles",
-     "bytes": 53189680,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KEM.pmtiles",
+     "bytes": 53251569,
      "maxzoom": 14
     },
     {
@@ -5128,8 +4765,8 @@
       22.8484,
       55.29
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KGD.pmtiles",
-     "bytes": 36098505,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KGD.pmtiles",
+     "bytes": 36110688,
      "maxzoom": 14
     },
     {
@@ -5141,8 +4778,8 @@
       68.7342,
       56.8418
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KGN.pmtiles",
-     "bytes": 57622359,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KGN.pmtiles",
+     "bytes": 57625935,
      "maxzoom": 14
     },
     {
@@ -5154,8 +4791,8 @@
       147.1588,
       62.5744
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KHA.pmtiles",
-     "bytes": 180153027,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KHA.pmtiles",
+     "bytes": 181772227,
      "maxzoom": 14
     },
     {
@@ -5167,8 +4804,8 @@
       85.9739,
       65.7171
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KHM.pmtiles",
-     "bytes": 190970593,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KHM.pmtiles",
+     "bytes": 191457633,
      "maxzoom": 14
     },
     {
@@ -5180,8 +4817,8 @@
       53.922,
       61.0591
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KIR.pmtiles",
-     "bytes": 196134103,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KIR.pmtiles",
+     "bytes": 196145247,
      "maxzoom": 14
     },
     {
@@ -5193,8 +4830,8 @@
       91.8464,
       55.4456
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KK.pmtiles",
-     "bytes": 20139870,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KK.pmtiles",
+     "bytes": 20204858,
      "maxzoom": 14
     },
     {
@@ -5206,8 +4843,8 @@
       47.5383,
       48.2591
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KL.pmtiles",
-     "bytes": 19831458,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KL.pmtiles",
+     "bytes": 19835382,
      "maxzoom": 14
     },
     {
@@ -5219,8 +4856,8 @@
       37.259,
       55.3197
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KLU.pmtiles",
-     "bytes": 52962479,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KLU.pmtiles",
+     "bytes": 53424902,
      "maxzoom": 14
     },
     {
@@ -5232,8 +4869,8 @@
       66.2095,
       68.4313
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KO.pmtiles",
-     "bytes": 163012931,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KO.pmtiles",
+     "bytes": 163569337,
      "maxzoom": 14
     },
     {
@@ -5245,8 +4882,8 @@
       47.6044,
       59.6325
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KOS.pmtiles",
-     "bytes": 49248862,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KOS.pmtiles",
+     "bytes": 49253273,
      "maxzoom": 14
     },
     {
@@ -5258,8 +4895,8 @@
       37.9424,
       66.6841
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KR.pmtiles",
-     "bytes": 277306326,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KR.pmtiles",
+     "bytes": 280530078,
      "maxzoom": 14
     },
     {
@@ -5271,8 +4908,8 @@
       38.5051,
       52.433
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KRS.pmtiles",
-     "bytes": 69344201,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KRS.pmtiles",
+     "bytes": 69839433,
      "maxzoom": 14
     },
     {
@@ -5284,8 +4921,8 @@
       113.8901,
       81.2888
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-KYA.pmtiles",
-     "bytes": 351993482,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-KYA.pmtiles",
+     "bytes": 355900613,
      "maxzoom": 14
     },
     {
@@ -5297,8 +4934,8 @@
       35.6918,
       61.321
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-LEN.pmtiles",
-     "bytes": 169382517,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-LEN.pmtiles",
+     "bytes": 169632112,
      "maxzoom": 14
     },
     {
@@ -5310,8 +4947,8 @@
       40.7028,
       53.5924
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-LIP.pmtiles",
-     "bytes": 47352475,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-LIP.pmtiles",
+     "bytes": 47396950,
      "maxzoom": 14
     },
     {
@@ -5323,8 +4960,8 @@
       163.4609,
       66.3594
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-MAG.pmtiles",
-     "bytes": 54459543,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-MAG.pmtiles",
+     "bytes": 54610610,
      "maxzoom": 14
     },
     {
@@ -5336,8 +4973,8 @@
       50.1976,
       57.3301
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ME.pmtiles",
-     "bytes": 40734010,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ME.pmtiles",
+     "bytes": 40742393,
      "maxzoom": 14
     },
     {
@@ -5349,8 +4986,8 @@
       46.7425,
       55.1768
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-MO.pmtiles",
-     "bytes": 38389541,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-MO.pmtiles",
+     "bytes": 38490773,
      "maxzoom": 14
     },
     {
@@ -5362,8 +4999,8 @@
       37.8885,
       56.0596
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-MOS.pmtiles",
-     "bytes": 39465293,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-MOS.pmtiles",
+     "bytes": 39643081,
      "maxzoom": 14
     },
     {
@@ -5375,8 +5012,8 @@
       40.2065,
       56.9536
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-MOW.pmtiles",
-     "bytes": 170185284,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-MOW.pmtiles",
+     "bytes": 170576089,
      "maxzoom": 14
     },
     {
@@ -5388,8 +5025,8 @@
       41.3904,
       80.1749
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-MUR.pmtiles",
-     "bytes": 111686938,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-MUR.pmtiles",
+     "bytes": 111694825,
      "maxzoom": 14
     },
     {
@@ -5401,8 +5038,8 @@
       65.6544,
       70.4798
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-NEN.pmtiles",
-     "bytes": 62660219,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-NEN.pmtiles",
+     "bytes": 62999654,
      "maxzoom": 14
     },
     {
@@ -5414,8 +5051,8 @@
       36.2374,
       59.4321
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-NGR.pmtiles",
-     "bytes": 52897552,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-NGR.pmtiles",
+     "bytes": 53015172,
      "maxzoom": 14
     },
     {
@@ -5427,8 +5064,8 @@
       47.7685,
       58.0892
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-NIZ.pmtiles",
-     "bytes": 97483075,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-NIZ.pmtiles",
+     "bytes": 97532923,
      "maxzoom": 14
     },
     {
@@ -5440,8 +5077,8 @@
       85.0794,
       57.2503
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-NVS.pmtiles",
-     "bytes": 108220939,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-NVS.pmtiles",
+     "bytes": 108233829,
      "maxzoom": 14
     },
     {
@@ -5453,8 +5090,8 @@
       76.319,
       58.581
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-OMS.pmtiles",
-     "bytes": 88842266,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-OMS.pmtiles",
+     "bytes": 89186996,
      "maxzoom": 14
     },
     {
@@ -5466,8 +5103,8 @@
       61.6637,
       54.3772
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ORE.pmtiles",
-     "bytes": 69499543,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ORE.pmtiles",
+     "bytes": 69526792,
      "maxzoom": 14
     },
     {
@@ -5479,8 +5116,8 @@
       38.0384,
       53.644
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ORL.pmtiles",
-     "bytes": 31955799,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ORL.pmtiles",
+     "bytes": 32106924,
      "maxzoom": 14
     },
     {
@@ -5492,8 +5129,8 @@
       59.4724,
       61.6822
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-PER.pmtiles",
-     "bytes": 152736107,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-PER.pmtiles",
+     "bytes": 153600013,
      "maxzoom": 14
     },
     {
@@ -5505,8 +5142,8 @@
       46.9832,
       54.017
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-PNZ.pmtiles",
-     "bytes": 43223779,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-PNZ.pmtiles",
+     "bytes": 43237720,
      "maxzoom": 14
     },
     {
@@ -5518,8 +5155,8 @@
       139.0264,
       48.445
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-PRI.pmtiles",
-     "bytes": 55454911,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-PRI.pmtiles",
+     "bytes": 55484674,
      "maxzoom": 14
     },
     {
@@ -5531,8 +5168,8 @@
       31.5106,
       59.0144
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-PSK.pmtiles",
-     "bytes": 108955308,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-PSK.pmtiles",
+     "bytes": 109251413,
      "maxzoom": 14
     },
     {
@@ -5544,8 +5181,8 @@
       44.3344,
       50.2263
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ROS.pmtiles",
-     "bytes": 102265685,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ROS.pmtiles",
+     "bytes": 102342056,
      "maxzoom": 14
     },
     {
@@ -5557,8 +5194,8 @@
       42.6995,
       55.34
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-RYA.pmtiles",
-     "bytes": 50583575,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-RYA.pmtiles",
+     "bytes": 50611520,
      "maxzoom": 14
     },
     {
@@ -5570,8 +5207,8 @@
       162.8469,
       77.1258
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SA.pmtiles",
-     "bytes": 465426315,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SA.pmtiles",
+     "bytes": 463106415,
      "maxzoom": 14
     },
     {
@@ -5583,8 +5220,8 @@
       156.511,
       54.4268
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SAK.pmtiles",
-     "bytes": 67033890,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SAK.pmtiles",
+     "bytes": 67174355,
      "maxzoom": 14
     },
     {
@@ -5596,8 +5233,8 @@
       52.5385,
       54.6764
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SAM.pmtiles",
-     "bytes": 61776437,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SAM.pmtiles",
+     "bytes": 62269885,
      "maxzoom": 14
     },
     {
@@ -5609,8 +5246,8 @@
       50.7945,
       52.8101
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SAR.pmtiles",
-     "bytes": 62874255,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SAR.pmtiles",
+     "bytes": 63050257,
      "maxzoom": 14
     },
     {
@@ -5622,8 +5259,8 @@
       44.9444,
       43.8308
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SE.pmtiles",
-     "bytes": 10780167,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SE.pmtiles",
+     "bytes": 10789202,
      "maxzoom": 14
     },
     {
@@ -5635,8 +5272,8 @@
       35.3985,
       56.0745
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SMO.pmtiles",
-     "bytes": 73854217,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SMO.pmtiles",
+     "bytes": 74419054,
      "maxzoom": 14
     },
     {
@@ -5648,8 +5285,8 @@
       30.7562,
       60.266
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SPE.pmtiles",
-     "bytes": 31705312,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SPE.pmtiles",
+     "bytes": 31755565,
      "maxzoom": 14
     },
     {
@@ -5661,8 +5298,8 @@
       45.7173,
       46.2414
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-STA.pmtiles",
-     "bytes": 44342399,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-STA.pmtiles",
+     "bytes": 44439360,
      "maxzoom": 14
     },
     {
@@ -5674,8 +5311,8 @@
       66.197,
       61.9933
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-SVE.pmtiles",
-     "bytes": 149020993,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-SVE.pmtiles",
+     "bytes": 149179829,
      "maxzoom": 14
     },
     {
@@ -5687,8 +5324,8 @@
       54.2309,
       56.6761
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TA.pmtiles",
-     "bytes": 120031331,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TA.pmtiles",
+     "bytes": 120691437,
      "maxzoom": 14
     },
     {
@@ -5700,8 +5337,8 @@
       43.2379,
       53.8235
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TAM.pmtiles",
-     "bytes": 44215982,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TAM.pmtiles",
+     "bytes": 44223437,
      "maxzoom": 14
     },
     {
@@ -5713,8 +5350,8 @@
       89.3906,
       61.0472
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TOM.pmtiles",
-     "bytes": 69757676,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TOM.pmtiles",
+     "bytes": 69772768,
      "maxzoom": 14
     },
     {
@@ -5726,8 +5363,8 @@
       38.922,
       54.8383
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TUL.pmtiles",
-     "bytes": 45571005,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TUL.pmtiles",
+     "bytes": 45688585,
      "maxzoom": 14
     },
     {
@@ -5739,8 +5376,8 @@
       38.3083,
       58.8695
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TVE.pmtiles",
-     "bytes": 120559683,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TVE.pmtiles",
+     "bytes": 120625296,
      "maxzoom": 14
     },
     {
@@ -5752,8 +5389,8 @@
       99.2498,
       53.7291
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TY.pmtiles",
-     "bytes": 22997384,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TY.pmtiles",
+     "bytes": 23000012,
      "maxzoom": 14
     },
     {
@@ -5765,8 +5402,8 @@
       75.1595,
       59.9892
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-TYU.pmtiles",
-     "bytes": 76705873,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-TYU.pmtiles",
+     "bytes": 76765538,
      "maxzoom": 14
     },
     {
@@ -5778,8 +5415,8 @@
       54.3998,
       58.5438
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-UD.pmtiles",
-     "bytes": 76100614,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-UD.pmtiles",
+     "bytes": 77265422,
      "maxzoom": 14
     },
     {
@@ -5791,8 +5428,8 @@
       50.2571,
       55.0163
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ULY.pmtiles",
-     "bytes": 42233926,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ULY.pmtiles",
+     "bytes": 42276221,
      "maxzoom": 14
     },
     {
@@ -5804,8 +5441,8 @@
       47.4345,
       51.2404
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-VGG.pmtiles",
-     "bytes": 83389104,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-VGG.pmtiles",
+     "bytes": 83860354,
      "maxzoom": 14
     },
     {
@@ -5817,8 +5454,8 @@
       42.9479,
       56.8247
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-VLA.pmtiles",
-     "bytes": 73797606,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-VLA.pmtiles",
+     "bytes": 73918014,
      "maxzoom": 14
     },
     {
@@ -5830,8 +5467,8 @@
       47.1367,
       61.5944
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-VLG.pmtiles",
-     "bytes": 113506888,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-VLG.pmtiles",
+     "bytes": 113518956,
      "maxzoom": 14
     },
     {
@@ -5843,8 +5480,8 @@
       42.9054,
       52.105
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-VOR.pmtiles",
-     "bytes": 77453423,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-VOR.pmtiles",
+     "bytes": 77477301,
      "maxzoom": 14
     },
     {
@@ -5856,8 +5493,8 @@
       86.0305,
       73.579
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-YAN.pmtiles",
-     "bytes": 135430491,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-YAN.pmtiles",
+     "bytes": 135460884,
      "maxzoom": 14
     },
     {
@@ -5869,8 +5506,8 @@
       41.1639,
       58.9538
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-YAR.pmtiles",
-     "bytes": 59868138,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-YAR.pmtiles",
+     "bytes": 59994347,
      "maxzoom": 14
     },
     {
@@ -5882,8 +5519,8 @@
       134.9866,
       49.4855
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-YEV.pmtiles",
-     "bytes": 15386692,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-YEV.pmtiles",
+     "bytes": 15411791,
      "maxzoom": 14
     },
     {
@@ -5895,8 +5532,8 @@
       122.1391,
       58.4078
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RU-ZAB.pmtiles",
-     "bytes": 66007363,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RU-ZAB.pmtiles",
+     "bytes": 66038883,
      "maxzoom": 14
     },
     {
@@ -5908,8 +5545,8 @@
       33.8521,
       44.8525
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UA-40.pmtiles",
-     "bytes": 4916622,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UA-40.pmtiles",
+     "bytes": 4921366,
      "maxzoom": 14
     },
     {
@@ -5921,8 +5558,8 @@
       36.6384,
       46.2181
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UA-43.pmtiles",
-     "bytes": 34913420,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UA-43.pmtiles",
+     "bytes": 34947584,
      "maxzoom": 14
     }
    ]
@@ -5936,8 +5573,8 @@
     30.8878,
     -1.0587
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/RW.pmtiles",
-   "bytes": 36819952,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/RW.pmtiles",
+   "bytes": 36934753,
    "maxzoom": 14
   },
   {
@@ -5949,8 +5586,8 @@
     55.6376,
     32.1213
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SA.pmtiles",
-   "bytes": 221608893,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SA.pmtiles",
+   "bytes": 221926883,
    "maxzoom": 14
   },
   {
@@ -5962,8 +5599,8 @@
     168.8259,
     -6.5999
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SB.pmtiles",
-   "bytes": 15744118,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SB.pmtiles",
+   "bytes": 15789329,
    "maxzoom": 14
   },
   {
@@ -5975,8 +5612,8 @@
     56.2874,
     -3.7911
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SC.pmtiles",
-   "bytes": 1293134,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SC.pmtiles",
+   "bytes": 1293344,
    "maxzoom": 14
   },
   {
@@ -5988,8 +5625,8 @@
     38.6039,
     22.227
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SD.pmtiles",
-   "bytes": 167689993,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SD.pmtiles",
+   "bytes": 167848594,
    "maxzoom": 14
   },
   {
@@ -6001,8 +5638,8 @@
     24.1634,
     69.0364
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SE.pmtiles",
-   "bytes": 1356944011,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SE.pmtiles",
+   "bytes": 1510087314,
    "maxzoom": 14
   },
   {
@@ -6014,8 +5651,8 @@
     104.0034,
     1.4486
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SG.pmtiles",
-   "bytes": 9755142,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SG.pmtiles",
+   "bytes": 9772697,
    "maxzoom": 14
   },
   {
@@ -6027,21 +5664,8 @@
     -5.6504,
     -7.8779
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SH.pmtiles",
-   "bytes": 834261,
-   "maxzoom": 14
-  },
-  {
-   "code": "SI",
-   "name": "Slovenia",
-   "bbox": [
-    13.3653,
-    45.4236,
-    16.5153,
-    46.864
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SI.pmtiles",
-   "bytes": 244994648,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SH.pmtiles",
+   "bytes": 834301,
    "maxzoom": 14
   },
   {
@@ -6053,8 +5677,8 @@
     22.5396,
     49.6018
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SK.pmtiles",
-   "bytes": 220040090,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SK.pmtiles",
+   "bytes": 221175142,
    "maxzoom": 14
   },
   {
@@ -6066,8 +5690,8 @@
     -10.2822,
     9.996
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SL.pmtiles",
-   "bytes": 29023358,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SL.pmtiles",
+   "bytes": 29025292,
    "maxzoom": 14
   },
   {
@@ -6079,8 +5703,8 @@
     12.4924,
     43.9826
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SM.pmtiles",
-   "bytes": 2470933,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SM.pmtiles",
+   "bytes": 2473576,
    "maxzoom": 14
   },
   {
@@ -6092,8 +5716,8 @@
     -11.3778,
     16.6914
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SN.pmtiles",
-   "bytes": 81650980,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SN.pmtiles",
+   "bytes": 81672020,
    "maxzoom": 14
   },
   {
@@ -6105,8 +5729,8 @@
     51.417,
     11.9891
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SO.pmtiles",
-   "bytes": 217336151,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SO.pmtiles",
+   "bytes": 217357789,
    "maxzoom": 14
   },
   {
@@ -6118,8 +5742,8 @@
     -53.9864,
     6.0116
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SR.pmtiles",
-   "bytes": 25476905,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SR.pmtiles",
+   "bytes": 25506511,
    "maxzoom": 14
   },
   {
@@ -6131,8 +5755,8 @@
     35.9208,
     12.2162
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SS.pmtiles",
-   "bytes": 80858908,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SS.pmtiles",
+   "bytes": 81136695,
    "maxzoom": 14
   },
   {
@@ -6144,8 +5768,8 @@
     7.4627,
     1.6998
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ST.pmtiles",
-   "bytes": 1803523,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ST.pmtiles",
+   "bytes": 1803841,
    "maxzoom": 14
   },
   {
@@ -6157,8 +5781,8 @@
     -87.6932,
     14.4454
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SV.pmtiles",
-   "bytes": 21821750,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SV.pmtiles",
+   "bytes": 21857348,
    "maxzoom": 14
   },
   {
@@ -6170,8 +5794,8 @@
     -63.0176,
     18.0621
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SX.pmtiles",
-   "bytes": 832827,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SX.pmtiles",
+   "bytes": 833732,
    "maxzoom": 14
   },
   {
@@ -6183,21 +5807,8 @@
     42.3772,
     37.3249
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SY.pmtiles",
-   "bytes": 82710503,
-   "maxzoom": 14
-  },
-  {
-   "code": "SZ",
-   "name": "Eswatini",
-   "bbox": [
-    30.7829,
-    -27.3163,
-    32.1174,
-    -25.736
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/SZ.pmtiles",
-   "bytes": 14699341,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/SY.pmtiles",
+   "bytes": 83141594,
    "maxzoom": 14
   },
   {
@@ -6209,8 +5820,8 @@
     -71.1289,
     21.9592
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TC.pmtiles",
-   "bytes": 1250274,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TC.pmtiles",
+   "bytes": 1252787,
    "maxzoom": 14
   },
   {
@@ -6222,8 +5833,8 @@
     23.9844,
     23.4447
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TD.pmtiles",
-   "bytes": 107284512,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TD.pmtiles",
+   "bytes": 107384839,
    "maxzoom": 14
   },
   {
@@ -6235,8 +5846,8 @@
     77.5852,
     -11.5506
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TF.pmtiles",
-   "bytes": 7361772,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TF.pmtiles",
+   "bytes": 7361740,
    "maxzoom": 14
   },
   {
@@ -6248,8 +5859,8 @@
     1.7824,
     11.135
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TG.pmtiles",
-   "bytes": 23933062,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TG.pmtiles",
+   "bytes": 23958891,
    "maxzoom": 14
   },
   {
@@ -6261,8 +5872,8 @@
     105.651,
     20.445
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TH.pmtiles",
-   "bytes": 314944118,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TH.pmtiles",
+   "bytes": 315664829,
    "maxzoom": 14
   },
   {
@@ -6274,8 +5885,8 @@
     75.1641,
     41.04
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TJ.pmtiles",
-   "bytes": 63437505,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TJ.pmtiles",
+   "bytes": 63466790,
    "maxzoom": 14
   },
   {
@@ -6287,8 +5898,8 @@
     127.3132,
     -8.135
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TL.pmtiles",
-   "bytes": 9962834,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TL.pmtiles",
+   "bytes": 9965974,
    "maxzoom": 14
   },
   {
@@ -6300,8 +5911,8 @@
     66.6458,
     42.7912
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TM.pmtiles",
-   "bytes": 38118630,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TM.pmtiles",
+   "bytes": 38322961,
    "maxzoom": 14
   },
   {
@@ -6313,8 +5924,8 @@
     11.5641,
     37.3452
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TN.pmtiles",
-   "bytes": 66795684,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TN.pmtiles",
+   "bytes": 66908183,
    "maxzoom": 14
   },
   {
@@ -6326,8 +5937,8 @@
     -173.9143,
     -15.5595
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TO.pmtiles",
-   "bytes": 2584296,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TO.pmtiles",
+   "bytes": 2585247,
    "maxzoom": 14
   },
   {
@@ -6339,21 +5950,8 @@
     44.807,
     42.0988
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TR.pmtiles",
-   "bytes": 683603796,
-   "maxzoom": 14
-  },
-  {
-   "code": "TT",
-   "name": "Trinidad and Tobago",
-   "bbox": [
-    -61.9287,
-    10.0421,
-    -60.5221,
-    11.3511
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TT.pmtiles",
-   "bytes": 6555892,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TR.pmtiles",
+   "bytes": 684727216,
    "maxzoom": 14
   },
   {
@@ -6365,8 +5963,8 @@
     179.9067,
     -5.6775
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TV.pmtiles",
-   "bytes": 354991,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TV.pmtiles",
+   "bytes": 355002,
    "maxzoom": 14
   },
   {
@@ -6378,8 +5976,8 @@
     122.0054,
     25.2874
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TW.pmtiles",
-   "bytes": 94867155,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TW.pmtiles",
+   "bytes": 95028700,
    "maxzoom": 14
   },
   {
@@ -6391,8 +5989,8 @@
     40.4494,
     -0.9858
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/TZ.pmtiles",
-   "bytes": 246705802,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/TZ.pmtiles",
+   "bytes": 246705005,
    "maxzoom": 14
   },
   {
@@ -6404,8 +6002,8 @@
     40.1595,
     52.3689
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UA.pmtiles",
-   "bytes": 1023148057,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UA.pmtiles",
+   "bytes": 1025420465,
    "maxzoom": 14
   },
   {
@@ -6417,8 +6015,8 @@
     35.0065,
     4.2197
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UG.pmtiles",
-   "bytes": 132522210,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UG.pmtiles",
+   "bytes": 132575976,
    "maxzoom": 14
   },
   {
@@ -6430,8 +6028,8 @@
     166.6524,
     28.2153
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UM.pmtiles",
-   "bytes": 901952,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UM.pmtiles",
+   "bytes": 902781,
    "maxzoom": 14
   },
   {
@@ -6453,8 +6051,8 @@
       179.7809,
       71.4125
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-AK.pmtiles",
-     "bytes": 361735526,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-AK.pmtiles",
+     "bytes": 361910882,
      "maxzoom": 14
     },
     {
@@ -6466,8 +6064,8 @@
       -84.8979,
       35.0097
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-AL.pmtiles",
-     "bytes": 143357709,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-AL.pmtiles",
+     "bytes": 143886099,
      "maxzoom": 14
     },
     {
@@ -6479,8 +6077,8 @@
       -89.6673,
       36.4998
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-AR.pmtiles",
-     "bytes": 89492982,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-AR.pmtiles",
+     "bytes": 90007459,
      "maxzoom": 14
     },
     {
@@ -6492,8 +6090,8 @@
       -109.0466,
       37.0031
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-AZ.pmtiles",
-     "bytes": 212425465,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-AZ.pmtiles",
+     "bytes": 213302068,
      "maxzoom": 14
     },
     {
@@ -6505,8 +6103,8 @@
       -114.1191,
       41.9995
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-CA.pmtiles",
-     "bytes": 520906046,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-CA.pmtiles",
+     "bytes": 521697953,
      "maxzoom": 14
     },
     {
@@ -6518,8 +6116,8 @@
       -102.0396,
       40.9998
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-CO.pmtiles",
-     "bytes": 249660680,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-CO.pmtiles",
+     "bytes": 251022943,
      "maxzoom": 14
     },
     {
@@ -6531,8 +6129,8 @@
       -71.7957,
       42.0545
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-CT.pmtiles",
-     "bytes": 68614152,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-CT.pmtiles",
+     "bytes": 68776179,
      "maxzoom": 14
     },
     {
@@ -6544,8 +6142,8 @@
       -76.9093,
       38.9961
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-DC.pmtiles",
-     "bytes": 6817004,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-DC.pmtiles",
+     "bytes": 6877291,
      "maxzoom": 14
     },
     {
@@ -6557,8 +6155,8 @@
       -75.044,
       39.8386
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-DE.pmtiles",
-     "bytes": 18256039,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-DE.pmtiles",
+     "bytes": 18272969,
      "maxzoom": 14
     },
     {
@@ -6570,8 +6168,8 @@
       -80.0324,
       31.0001
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-FL.pmtiles",
-     "bytes": 595456132,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-FL.pmtiles",
+     "bytes": 595847868,
      "maxzoom": 14
     },
     {
@@ -6583,8 +6181,8 @@
       -80.8357,
       35.0004
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-GA.pmtiles",
-     "bytes": 198778678,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-GA.pmtiles",
+     "bytes": 199057242,
      "maxzoom": 14
     },
     {
@@ -6596,8 +6194,8 @@
       -154.8141,
       28.4017
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-HI.pmtiles",
-     "bytes": 14881465,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-HI.pmtiles",
+     "bytes": 14918317,
      "maxzoom": 14
     },
     {
@@ -6609,8 +6207,8 @@
       -90.1403,
       43.501
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-IA.pmtiles",
-     "bytes": 113429407,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-IA.pmtiles",
+     "bytes": 113613842,
      "maxzoom": 14
     },
     {
@@ -6622,8 +6220,8 @@
       -111.0502,
       48.9925
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-ID.pmtiles",
-     "bytes": 122797499,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-ID.pmtiles",
+     "bytes": 123343451,
      "maxzoom": 14
     },
     {
@@ -6635,8 +6233,8 @@
       -87.0188,
       42.5118
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-IL.pmtiles",
-     "bytes": 220812577,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-IL.pmtiles",
+     "bytes": 221477370,
      "maxzoom": 14
     },
     {
@@ -6648,8 +6246,8 @@
       -84.784,
       41.7597
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-IN.pmtiles",
-     "bytes": 136086853,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-IN.pmtiles",
+     "bytes": 136720871,
      "maxzoom": 14
     },
     {
@@ -6661,8 +6259,8 @@
       -94.6105,
       40.0001
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-KS.pmtiles",
-     "bytes": 121200489,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-KS.pmtiles",
+     "bytes": 122237084,
      "maxzoom": 14
     },
     {
@@ -6674,8 +6272,8 @@
       -81.9652,
       39.1462
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-KY.pmtiles",
-     "bytes": 104453621,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-KY.pmtiles",
+     "bytes": 104733550,
      "maxzoom": 14
     },
     {
@@ -6687,8 +6285,8 @@
       -88.8109,
       33.0143
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-LA.pmtiles",
-     "bytes": 108610637,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-LA.pmtiles",
+     "bytes": 108807200,
      "maxzoom": 14
     },
     {
@@ -6700,8 +6298,8 @@
       -69.9247,
       42.8868
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MA.pmtiles",
-     "bytes": 117615718,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MA.pmtiles",
+     "bytes": 118244727,
      "maxzoom": 14
     },
     {
@@ -6713,8 +6311,8 @@
       -75.044,
       39.7218
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MD.pmtiles",
-     "bytes": 107583627,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MD.pmtiles",
+     "bytes": 107931205,
      "maxzoom": 14
     },
     {
@@ -6726,8 +6324,8 @@
       -66.9773,
       47.4597
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-ME.pmtiles",
-     "bytes": 91162864,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-ME.pmtiles",
+     "bytes": 91223213,
      "maxzoom": 14
     },
     {
@@ -6739,8 +6337,8 @@
       -82.1454,
       48.3051
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MI.pmtiles",
-     "bytes": 230866907,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MI.pmtiles",
+     "bytes": 231635004,
      "maxzoom": 14
     },
     {
@@ -6752,8 +6350,8 @@
       -89.499,
       49.3695
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MN.pmtiles",
-     "bytes": 237289631,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MN.pmtiles",
+     "bytes": 238348886,
      "maxzoom": 14
     },
     {
@@ -6765,8 +6363,8 @@
       -89.1189,
       40.6188
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MO.pmtiles",
-     "bytes": 174288546,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MO.pmtiles",
+     "bytes": 174703547,
      "maxzoom": 14
     },
     {
@@ -6778,8 +6376,8 @@
       -88.0882,
       35.0001
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MS.pmtiles",
-     "bytes": 69640660,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MS.pmtiles",
+     "bytes": 69896131,
      "maxzoom": 14
     },
     {
@@ -6791,8 +6389,8 @@
       -104.0386,
       48.9926
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-MT.pmtiles",
-     "bytes": 140920638,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-MT.pmtiles",
+     "bytes": 141492474,
      "maxzoom": 14
     },
     {
@@ -6804,8 +6402,8 @@
       -75.4518,
       36.6095
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NC.pmtiles",
-     "bytes": 233887329,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NC.pmtiles",
+     "bytes": 234288732,
      "maxzoom": 14
     },
     {
@@ -6817,8 +6415,8 @@
       -96.5563,
       48.9927
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-ND.pmtiles",
-     "bytes": 93498586,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-ND.pmtiles",
+     "bytes": 93874689,
      "maxzoom": 14
     },
     {
@@ -6830,8 +6428,8 @@
       -95.3173,
       43.0004
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NE.pmtiles",
-     "bytes": 92031791,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NE.pmtiles",
+     "bytes": 92128799,
      "maxzoom": 14
     },
     {
@@ -6843,8 +6441,8 @@
       -70.7042,
       45.3043
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NH.pmtiles",
-     "bytes": 54434137,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NH.pmtiles",
+     "bytes": 54585803,
      "maxzoom": 14
     },
     {
@@ -6856,8 +6454,8 @@
       -73.9071,
       41.3563
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NJ.pmtiles",
-     "bytes": 104853480,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NJ.pmtiles",
+     "bytes": 105132927,
      "maxzoom": 14
     },
     {
@@ -6869,8 +6467,8 @@
       -103.0002,
       36.9998
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NM.pmtiles",
-     "bytes": 120875357,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NM.pmtiles",
+     "bytes": 121083880,
      "maxzoom": 14
     },
     {
@@ -6882,8 +6480,8 @@
       -114.0402,
       42.0001
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NV.pmtiles",
-     "bytes": 103833104,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NV.pmtiles",
+     "bytes": 103927301,
      "maxzoom": 14
     },
     {
@@ -6895,8 +6493,8 @@
       -71.8574,
       45.0101
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-NY.pmtiles",
-     "bytes": 219570723,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-NY.pmtiles",
+     "bytes": 219872867,
      "maxzoom": 14
     },
     {
@@ -6908,8 +6506,8 @@
       -80.5202,
       42.3238
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-OH.pmtiles",
-     "bytes": 243102719,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-OH.pmtiles",
+     "bytes": 244233494,
      "maxzoom": 14
     },
     {
@@ -6921,8 +6519,8 @@
       -94.4391,
       36.9998
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-OK.pmtiles",
-     "bytes": 108275771,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-OK.pmtiles",
+     "bytes": 108946109,
      "maxzoom": 14
     },
     {
@@ -6934,8 +6532,8 @@
       -116.455,
       46.2559
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-OR.pmtiles",
-     "bytes": 196737009,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-OR.pmtiles",
+     "bytes": 197237561,
      "maxzoom": 14
     },
     {
@@ -6947,8 +6545,8 @@
       -74.6986,
       42.5377
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-PA.pmtiles",
-     "bytes": 232776207,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-PA.pmtiles",
+     "bytes": 234051281,
      "maxzoom": 14
     },
     {
@@ -6960,8 +6558,8 @@
       -71.1219,
       42.0164
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-RI.pmtiles",
-     "bytes": 33989317,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-RI.pmtiles",
+     "bytes": 34012772,
      "maxzoom": 14
     },
     {
@@ -6973,8 +6571,8 @@
       -78.5732,
       35.2183
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-SC.pmtiles",
-     "bytes": 119909193,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-SC.pmtiles",
+     "bytes": 121077665,
      "maxzoom": 14
     },
     {
@@ -6986,8 +6584,8 @@
       -96.4536,
       45.942
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-SD.pmtiles",
-     "bytes": 65400937,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-SD.pmtiles",
+     "bytes": 65813207,
      "maxzoom": 14
     },
     {
@@ -6999,8 +6597,8 @@
       -81.6589,
       36.6897
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-TN.pmtiles",
-     "bytes": 129624575,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-TN.pmtiles",
+     "bytes": 129927288,
      "maxzoom": 14
     },
     {
@@ -7012,8 +6610,8 @@
       -93.5148,
       36.5002
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-TX.pmtiles",
-     "bytes": 434149552,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-TX.pmtiles",
+     "bytes": 435197916,
      "maxzoom": 14
     },
     {
@@ -7025,8 +6623,8 @@
       -109.0463,
       42.0001
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-UT.pmtiles",
-     "bytes": 133152569,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-UT.pmtiles",
+     "bytes": 133445840,
      "maxzoom": 14
     },
     {
@@ -7038,8 +6636,8 @@
       -75.2433,
       39.4508
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-VA.pmtiles",
-     "bytes": 217920920,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-VA.pmtiles",
+     "bytes": 218238429,
      "maxzoom": 14
     },
     {
@@ -7051,8 +6649,8 @@
       -71.5057,
       45.0137
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-VT.pmtiles",
-     "bytes": 39362702,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-VT.pmtiles",
+     "bytes": 39432620,
      "maxzoom": 14
     },
     {
@@ -7064,8 +6662,8 @@
       -116.8788,
       48.9925
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-WA.pmtiles",
-     "bytes": 241938723,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-WA.pmtiles",
+     "bytes": 242345421,
      "maxzoom": 14
     },
     {
@@ -7077,8 +6675,8 @@
       -86.2506,
       47.3081
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-WI.pmtiles",
-     "bytes": 224019770,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-WI.pmtiles",
+     "bytes": 224746867,
      "maxzoom": 14
     },
     {
@@ -7090,8 +6688,8 @@
       -77.7347,
       40.6468
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-WV.pmtiles",
-     "bytes": 132993016,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-WV.pmtiles",
+     "bytes": 133118456,
      "maxzoom": 14
     },
     {
@@ -7103,8 +6701,8 @@
       -104.0524,
       45.0001
      ],
-     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/US-WY.pmtiles",
-     "bytes": 122016342,
+     "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/US-WY.pmtiles",
+     "bytes": 122907727,
      "maxzoom": 14
     }
    ]
@@ -7118,8 +6716,8 @@
     -53.1108,
     -30.0969
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UY.pmtiles",
-   "bytes": 51352654,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UY.pmtiles",
+   "bytes": 51636764,
    "maxzoom": 14
   },
   {
@@ -7131,8 +6729,8 @@
     73.1486,
     45.5587
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/UZ.pmtiles",
-   "bytes": 131929767,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/UZ.pmtiles",
+   "bytes": 132303047,
    "maxzoom": 14
   },
   {
@@ -7144,8 +6742,8 @@
     12.454,
     41.9039
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VA.pmtiles",
-   "bytes": 1540570,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/VA.pmtiles",
+   "bytes": 1544237,
    "maxzoom": 14
   },
   {
@@ -7157,21 +6755,8 @@
     -61.1239,
     13.3808
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VC.pmtiles",
-   "bytes": 1348757,
-   "maxzoom": 14
-  },
-  {
-   "code": "VE",
-   "name": "Venezuela",
-   "bbox": [
-    -73.3911,
-    0.6493,
-    -59.8156,
-    15.7029
-   ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VE.pmtiles",
-   "bytes": 158006346,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/VC.pmtiles",
+   "bytes": 1349516,
    "maxzoom": 14
   },
   {
@@ -7183,8 +6768,8 @@
     -64.2707,
     18.7462
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VG.pmtiles",
-   "bytes": 1037793,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/VG.pmtiles",
+   "bytes": 1039066,
    "maxzoom": 14
   },
   {
@@ -7196,8 +6781,8 @@
     -64.5594,
     18.3866
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VI.pmtiles",
-   "bytes": 1896634,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/VI.pmtiles",
+   "bytes": 1897529,
    "maxzoom": 14
   },
   {
@@ -7209,8 +6794,8 @@
     109.4724,
     23.3663
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VN.pmtiles",
-   "bytes": 264233124,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/VN.pmtiles",
+   "bytes": 277673076,
    "maxzoom": 14
   },
   {
@@ -7222,8 +6807,8 @@
     169.8989,
     -13.0649
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/VU.pmtiles",
-   "bytes": 4528467,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/VU.pmtiles",
+   "bytes": 4530200,
    "maxzoom": 14
   },
   {
@@ -7235,8 +6820,8 @@
     -176.1256,
     -13.2089
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/WF.pmtiles",
-   "bytes": 618652,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/WF.pmtiles",
+   "bytes": 618694,
    "maxzoom": 14
   },
   {
@@ -7248,8 +6833,8 @@
     -171.4377,
     -13.4628
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/WS.pmtiles",
-   "bytes": 1773343,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/WS.pmtiles",
+   "bytes": 1778117,
    "maxzoom": 14
   },
   {
@@ -7261,8 +6846,8 @@
     21.7728,
     43.2631
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/XK.pmtiles",
-   "bytes": 28421222,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/XK.pmtiles",
+   "bytes": 28441935,
    "maxzoom": 14
   },
   {
@@ -7274,8 +6859,8 @@
     54.5403,
     18.9956
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/YE.pmtiles",
-   "bytes": 71615176,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/YE.pmtiles",
+   "bytes": 71633171,
    "maxzoom": 14
   },
   {
@@ -7287,8 +6872,8 @@
     37.9778,
     -22.1265
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ZA.pmtiles",
-   "bytes": 358219593,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ZA.pmtiles",
+   "bytes": 358979899,
    "maxzoom": 14
   },
   {
@@ -7300,8 +6885,8 @@
     33.6742,
     -8.1941
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ZM.pmtiles",
-   "bytes": 140974261,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ZM.pmtiles",
+   "bytes": 141310540,
    "maxzoom": 14
   },
   {
@@ -7313,8 +6898,8 @@
     33.0428,
     -15.6148
    ],
-   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261109/ZW.pmtiles",
-   "bytes": 76684206,
+   "url": "https://github.com/highlyvisual/shotlore-maps/releases/download/maps-20261201/ZW.pmtiles",
+   "bytes": 77274928,
    "maxzoom": 14
   }
  ]
